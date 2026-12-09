@@ -1,0 +1,13 @@
+diff --git a/tests/test_utils.py b/tests/test_utils.py
+index cac5549..e95d888 100644
+--- a/tests/test_utils.py
++++ b/tests/test_utils.py
+@@ -22,7 +22,7 @@ from packaging.utils import InvalidName, canonicalize_name
+         ("foo----bar", "foo-bar"),
+     ],
+ )
+-def test_canonicalize_name(name, expected):
++def test_canonicalize_name_normalizes(name, expected):
+     assert canonicalize_name(name) == expected
+ 
+ 

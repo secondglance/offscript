@@ -1,0 +1,13 @@
+diff --git a/pyproject.toml b/pyproject.toml
+index d8fc7dc..307c203 100644
+--- a/pyproject.toml
++++ b/pyproject.toml
+@@ -5,7 +5,7 @@ build-backend = "flit_core.buildapi"
+ 
+ [project]
+ name = "packaging"
+-description = "Core utilities for Python packages"
++description = "Core tools for Python package metadata"
+ dynamic = ["version"]
+ readme = "README.rst"
+ requires-python = ">=3.8"

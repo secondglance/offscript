@@ -1,0 +1,21 @@
+diff --git a/src/snapshot-value.ts b/src/snapshot-value.ts
+index a4e917b..f71a610 100644
+--- a/src/snapshot-value.ts
++++ b/src/snapshot-value.ts
+@@ -1,3 +1,3 @@
+ export function snapshotValue() {
+-  return { this: { is: new Set(['of', 'snapshot']) } }
++  return { this: { is: new Set(['of', 'snapshot', 'detail']) } }
+ }
+diff --git a/test/core/test/__snapshots__/snapshot.test.ts.snap b/test/core/test/__snapshots__/snapshot.test.ts.snap
+index 81b72a5..4f92829 100644
+--- a/test/core/test/__snapshots__/snapshot.test.ts.snap
++++ b/test/core/test/__snapshots__/snapshot.test.ts.snap
+@@ -6,6 +6,7 @@ exports[`object 1`] = `
+     "is": Set {
+       "of",
+       "snapshot",
++      "detail",
+     },
+   },
+ }

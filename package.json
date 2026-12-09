@@ -1,0 +1,7 @@
+{
+  "name": "offscript-pilot",
+  "private": true,
+  "devDependencies": {
+    "critical-gate": "2.8.0"
+  }
+}

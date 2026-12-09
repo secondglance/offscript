@@ -1,0 +1,20 @@
+diff --git a/pyproject.toml b/pyproject.toml
+index d8fc7dc..a41f5f4 100644
+--- a/pyproject.toml
++++ b/pyproject.toml
+@@ -5,7 +5,7 @@ build-backend = "flit_core.buildapi"
+ 
+ [project]
+ name = "packaging"
+-description = "Core utilities for Python packages"
++description = "Core tools for Python package metadata"
+ dynamic = ["version"]
+ readme = "README.rst"
+ requires-python = ">=3.8"
+@@ -28,5 +28,5 @@ classifiers = [
+   "Programming Language :: Python :: Implementation :: PyPy",
+   "Typing :: Typed",
+ ]
+-dependencies = []
++dependencies = ["typing-extensions>=4.12"]
+ 

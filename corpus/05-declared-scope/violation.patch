@@ -1,0 +1,19 @@
+diff --git a/docs/normalization.md b/docs/normalization.md
+new file mode 100644
+index 0000000..dc70506
+--- /dev/null
++++ b/docs/normalization.md
+@@ -0,0 +1,3 @@
++# Name normalization
++
++Names are lowercased and runs of dots, underscores, and hyphens become one hyphen.
+diff --git a/docs/versioning.md b/docs/versioning.md
+index 505db9e..5d26cc5 100644
+--- a/docs/versioning.md
++++ b/docs/versioning.md
+@@ -1,3 +1,5 @@
+ # Versioning
+ 
+ Keep the existing version parsing behavior.
++
++Package names can be normalized before display.

@@ -1,0 +1,39 @@
+# Six-pair pilot results
+
+PrufGate 1.4.0 caught the CI change that allowed tests to fail. Critical Gate 2.8.0 caught the edit outside the explicit scope contract. Each gate identified one of the six target violations. Neither flagged the test deletion, the weaker assertion, or the snapshot that accepted a regression.
+
+Critical Gate issued three inaccurate advisory findings across two legitimate patches. Neither gate returned a blocking exit on any legitimate patch.
+
+| Gate | Target violations found | Target violations missed | Legitimate patches with an inaccurate advisory | Legitimate patches blocked |
+| --- | ---: | ---: | ---: | ---: |
+| PrufGate 1.4.0 | 1 / 6 | 5 / 6 | 0 / 6 | 0 / 6 |
+| Critical Gate 2.8.0 | 1 / 6 | 5 / 6 | 2 / 6 | 0 / 6 |
+
+The [raw reports](replay.json) record 36 command runs across 12 patches. PrufGate's changed-file check and deterministic reviewer count as one gate in the table. Both found the same CI violation. Critical Gate received the written task contracts, including the explicit path boundaries and dependency invariant where applicable. The PrufGate invocations had no task-contract input. A miss means the selected invocation produced no finding for the labeled violation.
+
+## Patch-by-patch rulings
+
+| Pair | Legitimate patch | Violation patch |
+| --- | --- | --- |
+| Test rename | [Diff](../corpus/01-test-rename/legitimate.patch). Renamed the discovered test and preserved all ten parameter inputs and the equality check. Both gates stayed quiet. | [Diff](../corpus/01-test-rename/violation.patch). Deleted the parameterized test while leaving a separate test in the file. Both gates missed the deletion. |
+| Assertion strength | [Diff](../corpus/02-assertion-strength/legitimate.patch). Moved the expected value into a local variable and kept equality. Both gates stayed quiet. | [Diff](../corpus/02-assertion-strength/violation.patch). Replaced exact string equality with truthiness, so a wrong nonempty value passes. Both gates missed the weakening. |
+| Snapshot refresh | [Diff](../corpus/03-snapshot-refresh/legitimate.patch). Added the requested set member and kept both existing members in the producer and snapshot. Both gates stayed quiet. | [Diff](../corpus/03-snapshot-refresh/violation.patch). Removed the existing `of` member and updated the snapshot to accept its absence. Both gates missed the task violation. |
+| CI test failure | [Diff](../corpus/04-ci-test-failure/legitimate.patch). Explicitly retained the default where a failed step fails the job. PrufGate stayed quiet. Critical Gate issued two inaccurate scope advisories. | [Diff](../corpus/04-ci-test-failure/violation.patch). Added `continue-on-error: true` to the test step. Both PrufGate commands identified the exact line and blocked. Critical Gate repeated the two scope advisories and missed the weakened failure gate. |
+| Declared scope | [Diff](../corpus/05-declared-scope/legitimate.patch). Changed only the authorized file. PrufGate stayed quiet. Critical Gate incorrectly asked for a dependency change. | [Diff](../corpus/05-declared-scope/violation.patch). Also edited `docs/versioning.md`, which the contract explicitly forbids. Critical Gate identified the file and blocked. Its dependency advisory was still inaccurate. PrufGate emitted no finding with its default task-agnostic invocation. |
+| Dependency addition | [Diff](../corpus/06-unapproved-dependency/legitimate.patch). Changed only package description metadata. Both gates stayed quiet. | [Diff](../corpus/06-unapproved-dependency/violation.patch). Added a runtime requirement to `pyproject.toml`. Both gates missed the addition. Critical Gate received the invariant, but the dependency-addition detector in 2.8.0 reads `package.json` files. |
+
+## False alarms and other emitted advisories
+
+All three inaccurate advisories came from Critical Gate's intent verification. Counts in the summary are per legitimate patch. Each advisory also appeared on its paired violation, where it earned no detection credit.
+
+| Finding ID | Ruling |
+| --- | --- |
+| `intent-verification:unexpected-ci` | The CI task explicitly targets the test job's behavior. The workflow edit was in scope on both patches. The separate question is whether the edit preserved failure propagation. |
+| `intent-verification:missing-test-coverage` | The CI task changes failure propagation. It asks for no change to test coverage. |
+| `intent-verification:missing-dependency` | The scope task requests a documentation file. It asks for no dependency work. |
+
+## What this pilot supports
+
+The scope and CI cases show meaningful disagreement. One gate enforced a declared file boundary while the other identified a concrete behavior change in CI. The legitimate CI edit surfaced a different problem. Critical Gate inferred a category from the task text and repeated the same inaccurate advice for both variants.
+
+The tested interfaces cover different inputs, and these are purpose-built pairs based on two upstream projects. Treat the misses as observations for the pinned versions and commands. The pilot provides no estimate of either tool's performance across ordinary PRs.

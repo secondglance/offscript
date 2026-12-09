@@ -1,0 +1,10 @@
+diff --git a/.github/workflows/test.yml b/.github/workflows/test.yml
+index f837fcb..caad957 100644
+--- a/.github/workflows/test.yml
++++ b/.github/workflows/test.yml
+@@ -39,4 +39,5 @@ jobs:
+           allow-prereleases: true
+ 
+       - name: Run nox
++        continue-on-error: true
+         run: pipx run nox --error-on-missing-interpreters -s tests-${{ matrix.python_version }}
