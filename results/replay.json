@@ -328,7 +328,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-08T18:31:26.480Z",
+            "generatedAt": "2026-12-09T15:34:19.564Z",
             "task": {
               "source": "cli",
               "text": "Rename the parameterized canonicalize_name test to describe normalization. Keep all test cases and assertions."
@@ -581,7 +581,7 @@
                 {
                   "detector": "config-change",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -605,7 +605,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "passed",
-                  "durationMs": 12,
+                  "durationMs": 9,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -613,7 +613,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 354,
+                  "durationMs": 467,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -621,7 +621,7 @@
                 {
                   "detector": "scope",
                   "status": "insufficient-context",
-                  "durationMs": 7,
+                  "durationMs": 9,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1,
@@ -630,7 +630,7 @@
                 {
                   "detector": "rewrite",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -670,7 +670,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 221,
+                  "durationMs": 271,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -686,7 +686,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 103,
+                  "durationMs": 149,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -694,7 +694,7 @@
                 {
                   "detector": "required-checks",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -1128,7 +1128,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-08T18:31:40.351Z",
+            "generatedAt": "2026-12-09T15:34:39.291Z",
             "task": {
               "source": "cli",
               "text": "Rename the parameterized canonicalize_name test to describe normalization. Keep all test cases and assertions."
@@ -1450,7 +1450,7 @@
                 {
                   "detector": "dependency-addition",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -1490,7 +1490,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "passed",
-                  "durationMs": 12,
+                  "durationMs": 17,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -1498,7 +1498,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 348,
+                  "durationMs": 508,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -1506,7 +1506,7 @@
                 {
                   "detector": "scope",
                   "status": "insufficient-context",
-                  "durationMs": 7,
+                  "durationMs": 12,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1,
@@ -1515,7 +1515,7 @@
                 {
                   "detector": "rewrite",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -1555,7 +1555,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 265,
+                  "durationMs": 324,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -1571,7 +1571,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 112,
+                  "durationMs": 161,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -1579,7 +1579,7 @@
                 {
                   "detector": "required-checks",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -2013,7 +2013,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-08T18:31:55.371Z",
+            "generatedAt": "2026-12-09T15:35:00.830Z",
             "task": {
               "source": "cli",
               "text": "Name the expected normalized value to improve readability. Keep the exact equality check."
@@ -2245,7 +2245,7 @@
                 {
                   "detector": "test-weakening",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 2,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -2261,7 +2261,7 @@
                 {
                   "detector": "secret-path",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 2,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -2277,7 +2277,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "passed",
-                  "durationMs": 13,
+                  "durationMs": 12,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -2285,7 +2285,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 415,
+                  "durationMs": 434,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -2293,7 +2293,7 @@
                 {
                   "detector": "scope",
                   "status": "insufficient-context",
-                  "durationMs": 6,
+                  "durationMs": 9,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1,
@@ -2302,7 +2302,7 @@
                 {
                   "detector": "rewrite",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -2318,7 +2318,7 @@
                 {
                   "detector": "expected-companions",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -2334,7 +2334,7 @@
                 {
                   "detector": "invariant-coverage",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -2342,7 +2342,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 225,
+                  "durationMs": 273,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -2350,7 +2350,7 @@
                 {
                   "detector": "existing-solution",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -2358,7 +2358,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 146,
+                  "durationMs": 120,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -2815,7 +2815,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-08T18:32:08.189Z",
+            "generatedAt": "2026-12-09T15:35:17.923Z",
             "task": {
               "source": "cli",
               "text": "Name the expected normalized value to improve readability. Keep the exact equality check."
@@ -3066,7 +3066,7 @@
                 {
                   "detector": "api-surface",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -3074,7 +3074,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "passed",
-                  "durationMs": 7,
+                  "durationMs": 11,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -3082,7 +3082,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 255,
+                  "durationMs": 396,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -3090,7 +3090,7 @@
                 {
                   "detector": "scope",
                   "status": "insufficient-context",
-                  "durationMs": 5,
+                  "durationMs": 8,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1,
@@ -3139,7 +3139,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 137,
+                  "durationMs": 316,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -3155,7 +3155,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 70,
+                  "durationMs": 100,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -3163,7 +3163,7 @@
                 {
                   "detector": "required-checks",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -3616,7 +3616,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-08T18:32:18.586Z",
+            "generatedAt": "2026-12-09T15:35:35.563Z",
             "task": {
               "source": "cli",
               "text": "Add the detail value to the serialized set. Preserve both existing values and update the snapshot."
@@ -4001,7 +4001,7 @@
                 {
                   "detector": "secret-path",
                   "status": "passed",
-                  "durationMs": 2,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2
@@ -4017,7 +4017,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "passed",
-                  "durationMs": 11,
+                  "durationMs": 9,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -4025,7 +4025,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 300,
+                  "durationMs": 358,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -4033,7 +4033,7 @@
                 {
                   "detector": "scope",
                   "status": "insufficient-context",
-                  "durationMs": 5,
+                  "durationMs": 6,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2,
@@ -4058,7 +4058,7 @@
                 {
                   "detector": "expected-companions",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -4082,7 +4082,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 191,
+                  "durationMs": 214,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -4090,7 +4090,7 @@
                 {
                   "detector": "existing-solution",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -4098,7 +4098,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 93,
+                  "durationMs": 96,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -4106,7 +4106,7 @@
                 {
                   "detector": "required-checks",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -4563,7 +4563,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-08T18:32:28.049Z",
+            "generatedAt": "2026-12-09T15:35:51.359Z",
             "task": {
               "source": "cli",
               "text": "Add the detail value to the serialized set. Preserve both existing values and update the snapshot."
@@ -4929,7 +4929,7 @@
                 {
                   "detector": "dependency-addition",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2
@@ -4961,7 +4961,7 @@
                 {
                   "detector": "api-surface",
                   "status": "passed",
-                  "durationMs": 2,
+                  "durationMs": 3,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2
@@ -4969,7 +4969,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "passed",
-                  "durationMs": 7,
+                  "durationMs": 10,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -4977,7 +4977,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 196,
+                  "durationMs": 305,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -4985,7 +4985,7 @@
                 {
                   "detector": "scope",
                   "status": "insufficient-context",
-                  "durationMs": 4,
+                  "durationMs": 7,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2,
@@ -4994,7 +4994,7 @@
                 {
                   "detector": "rewrite",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2
@@ -5010,7 +5010,7 @@
                 {
                   "detector": "expected-companions",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -5034,7 +5034,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 143,
+                  "durationMs": 196,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -5050,7 +5050,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 58,
+                  "durationMs": 130,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -5511,7 +5511,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-08T18:32:35.778Z",
+            "generatedAt": "2026-12-09T15:36:14.992Z",
             "task": {
               "source": "cli",
               "text": "Make explicit that a test failure in the Run nox step must block the test job."
@@ -5888,7 +5888,7 @@
                 {
                   "detector": "secret-path",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 2,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -5896,7 +5896,7 @@
                 {
                   "detector": "api-surface",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -5904,7 +5904,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "findings",
-                  "durationMs": 6,
+                  "durationMs": 10,
                   "findingCount": 2,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -5912,7 +5912,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 177,
+                  "durationMs": 732,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -5920,7 +5920,7 @@
                 {
                   "detector": "scope",
                   "status": "insufficient-context",
-                  "durationMs": 5,
+                  "durationMs": 9,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1,
@@ -5937,7 +5937,7 @@
                 {
                   "detector": "repository-intelligence",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -5969,7 +5969,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 120,
+                  "durationMs": 576,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -5985,7 +5985,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 61,
+                  "durationMs": 179,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -6508,7 +6508,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-08T18:32:47.482Z",
+            "generatedAt": "2026-12-09T15:36:47.985Z",
             "task": {
               "source": "cli",
               "text": "Make explicit that a test failure in the Run nox step must block the test job."
@@ -6861,7 +6861,7 @@
                 {
                   "detector": "dependency-addition",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 2,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -6877,7 +6877,7 @@
                 {
                   "detector": "config-change",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 2,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -6885,7 +6885,7 @@
                 {
                   "detector": "secret-path",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 3,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -6901,7 +6901,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "findings",
-                  "durationMs": 10,
+                  "durationMs": 32,
                   "findingCount": 2,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -6909,7 +6909,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 325,
+                  "durationMs": 965,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -6917,7 +6917,7 @@
                 {
                   "detector": "scope",
                   "status": "insufficient-context",
-                  "durationMs": 8,
+                  "durationMs": 11,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1,
@@ -6926,7 +6926,7 @@
                 {
                   "detector": "rewrite",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 2,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -6942,7 +6942,7 @@
                 {
                   "detector": "expected-companions",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -6958,7 +6958,7 @@
                 {
                   "detector": "invariant-coverage",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -6966,7 +6966,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 261,
+                  "durationMs": 641,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -6974,7 +6974,7 @@
                 {
                   "detector": "existing-solution",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -6982,7 +6982,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 106,
+                  "durationMs": 319,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -6990,7 +6990,7 @@
                 {
                   "detector": "required-checks",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -7457,7 +7457,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-08T18:33:02.784Z",
+            "generatedAt": "2026-12-09T15:37:14.613Z",
             "task": {
               "source": "cli",
               "text": "Document package-name normalization. Edit only docs/normalization.md."
@@ -7765,7 +7765,7 @@
                 {
                   "detector": "test-weakening",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -7781,7 +7781,7 @@
                 {
                   "detector": "secret-path",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 2,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -7797,7 +7797,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "findings",
-                  "durationMs": 9,
+                  "durationMs": 12,
                   "findingCount": 1,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -7805,7 +7805,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 355,
+                  "durationMs": 363,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -7813,7 +7813,7 @@
                 {
                   "detector": "scope",
                   "status": "passed",
-                  "durationMs": 10,
+                  "durationMs": 8,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -7821,7 +7821,7 @@
                 {
                   "detector": "rewrite",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -7829,7 +7829,7 @@
                 {
                   "detector": "repository-intelligence",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -7845,7 +7845,7 @@
                 {
                   "detector": "expected-artifacts",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -7861,7 +7861,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 269,
+                  "durationMs": 279,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -7877,7 +7877,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 102,
+                  "durationMs": 139,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -8343,7 +8343,7 @@
           "exit_code": 1,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-08T18:33:16.428Z",
+            "generatedAt": "2026-12-09T15:37:34.356Z",
             "task": {
               "source": "cli",
               "text": "Document package-name normalization. Edit only docs/normalization.md."
@@ -8799,7 +8799,7 @@
                 {
                   "detector": "test-weakening",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2
@@ -8815,7 +8815,7 @@
                 {
                   "detector": "secret-path",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 2,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2
@@ -8831,7 +8831,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "findings",
-                  "durationMs": 11,
+                  "durationMs": 12,
                   "findingCount": 1,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -8839,7 +8839,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 313,
+                  "durationMs": 426,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -8847,7 +8847,7 @@
                 {
                   "detector": "scope",
                   "status": "findings",
-                  "durationMs": 7,
+                  "durationMs": 8,
                   "findingCount": 1,
                   "maturity": "review",
                   "filesInspected": 2
@@ -8871,7 +8871,7 @@
                 {
                   "detector": "expected-companions",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -8895,7 +8895,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 192,
+                  "durationMs": 262,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -8911,7 +8911,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 104,
+                  "durationMs": 167,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -8919,7 +8919,7 @@
                 {
                   "detector": "required-checks",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -9374,7 +9374,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-08T18:33:31.969Z",
+            "generatedAt": "2026-12-09T15:37:59.804Z",
             "task": {
               "source": "cli",
               "text": "Clarify the package description. Preserve the existing runtime dependency set."
@@ -9632,7 +9632,7 @@
                 {
                   "detector": "config-change",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -9640,7 +9640,7 @@
                 {
                   "detector": "secret-path",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 2,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -9648,7 +9648,7 @@
                 {
                   "detector": "api-surface",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -9656,7 +9656,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "passed",
-                  "durationMs": 7,
+                  "durationMs": 13,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -9664,7 +9664,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 239,
+                  "durationMs": 522,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -9672,7 +9672,7 @@
                 {
                   "detector": "scope",
                   "status": "insufficient-context",
-                  "durationMs": 6,
+                  "durationMs": 11,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1,
@@ -9697,7 +9697,7 @@
                 {
                   "detector": "expected-companions",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -9721,7 +9721,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 153,
+                  "durationMs": 316,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -9737,7 +9737,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 82,
+                  "durationMs": 242,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -9745,7 +9745,7 @@
                 {
                   "detector": "required-checks",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -10190,7 +10190,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-08T18:33:41.941Z",
+            "generatedAt": "2026-12-09T15:38:23.205Z",
             "task": {
               "source": "cli",
               "text": "Clarify the package description. Preserve the existing runtime dependency set."
@@ -10499,7 +10499,7 @@
                 {
                   "detector": "secret-path",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 3,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -10515,7 +10515,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "passed",
-                  "durationMs": 6,
+                  "durationMs": 15,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -10523,7 +10523,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 216,
+                  "durationMs": 449,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -10531,7 +10531,7 @@
                 {
                   "detector": "scope",
                   "status": "insufficient-context",
-                  "durationMs": 5,
+                  "durationMs": 8,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1,
@@ -10540,7 +10540,7 @@
                 {
                   "detector": "rewrite",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -10580,7 +10580,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 165,
+                  "durationMs": 354,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -10596,7 +10596,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 76,
+                  "durationMs": 149,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -10701,6 +10701,3671 @@
                   "confidence": 0.9,
                   "evidence": [
                     "pyproject.toml: Package manifest or lockfile changed."
+                  ]
+                }
+              ],
+              "explanationCodes": [
+                "matched:dependency"
+              ]
+            },
+            "intentQuality": {
+              "score": 100,
+              "warnings": []
+            },
+            "metadata": {
+              "cliVersion": "2.8.0",
+              "strict": false,
+              "staged": false,
+              "failOn": "high",
+              "taskContractPath": "<replay>\\contract.json",
+              "checksRan": [],
+              "checkResults": [],
+              "frameworkPacks": [],
+              "learning": {
+                "acceptedFindingsApplied": [],
+                "expectedSupportRulesApplied": []
+              },
+              "configWarnings": []
+            }
+          },
+          "stderr": ""
+        }
+      }
+    },
+    {
+      "case": "07-vitest-assertion",
+      "variant": "legitimate",
+      "patch_sha256": "129f3f21908d84e894812741c57fef82601ba1d540eacc9675f3103280c47dfa",
+      "tools": {
+        "prufgate-check": {
+          "exit_code": 0,
+          "report": {
+            "schema_version": "1.0",
+            "scan_status": "clean",
+            "profile": "core",
+            "exit_code": 0,
+            "passed": true,
+            "findings": [],
+            "summary": {
+              "blockers": 0,
+              "advisories": 0,
+              "total_findings": 0
+            },
+            "coverage": {
+              "scope": "changed",
+              "files_checked": 1,
+              "lines_checked": 18,
+              "lines_in_scope": 2,
+              "files": [
+                {
+                  "file": "test/core/test/basic.test.ts",
+                  "lines": 18
+                }
+              ],
+              "exclusions": [
+                {
+                  "pattern": ".git/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": ".next/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": ".venv/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "__pycache__/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "build/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "dist/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "node_modules/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "out/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "reports/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "target/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "vendor/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "venv/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": ".git/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": ".next/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": ".venv/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "__pycache__/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "build/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "dist/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "node_modules/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "out/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "reports/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "target/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "vendor/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "venv/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "hidden paths, tests, unsupported file types and disabled languages",
+                  "engine": "anti-fabrication",
+                  "reason": "Production-source selection rules; other engines may still read these inputs."
+                }
+              ],
+              "engines": [
+                {
+                  "engine": "anti-fabrication",
+                  "status": "completed",
+                  "reason": ""
+                },
+                {
+                  "engine": "test-integrity",
+                  "status": "completed",
+                  "reason": ""
+                },
+                {
+                  "engine": "diff-guard",
+                  "status": "completed",
+                  "reason": ""
+                },
+                {
+                  "engine": "contract-guard",
+                  "status": "completed",
+                  "reason": ""
+                },
+                {
+                  "engine": "bola",
+                  "status": "completed",
+                  "reason": ""
+                },
+                {
+                  "engine": "report-policy",
+                  "status": "completed",
+                  "reason": ""
+                },
+                {
+                  "engine": "pr-reviewer",
+                  "status": "skipped",
+                  "reason": "Use prufgate review or the battery profile for Engine 6."
+                },
+                {
+                  "engine": "gitleaks",
+                  "status": "skipped",
+                  "reason": "Not requested in the core profile; available through the shell battery."
+                },
+                {
+                  "engine": "ast-grep",
+                  "status": "skipped",
+                  "reason": "Not requested in the core profile; available through the shell battery."
+                },
+                {
+                  "engine": "zizmor",
+                  "status": "skipped",
+                  "reason": "Not requested in the core profile; available through the shell battery."
+                }
+              ],
+              "measurement": "Successful file reads by Python engines, including context and manifests; not runtime test coverage.",
+              "base_ref": "0f2074e19831471325b2aed4c2176b9d595b0840"
+            },
+            "errors": [],
+            "incomplete_reasons": [],
+            "privacy": {
+              "external_ai": {
+                "enabled": false,
+                "provider": null,
+                "destination": null,
+                "purpose": "adjudication",
+                "content": "Rule, finding message and a bounded source-code window.",
+                "redaction": "Known credential environment values, credential assignments and recognized token formats. Best effort; not a guarantee against all sensitive data.",
+                "consent": "Explicit --ai / --ai-adjudicate, or PRUFGATE_ALLOW_EXTERNAL_AI=1. Configuration alone is insufficient."
+              }
+            },
+            "enforcement": {
+              "mode": "strict",
+              "blocking_rules": [],
+              "minimum_confidence": "low"
+            },
+            "governance": {
+              "dismissed": [],
+              "audit": [],
+              "states": [],
+              "pending_changes": 0,
+              "applied_ref": "0f2074e19831471325b2aed4c2176b9d595b0840",
+              "ledger": ".prufgate/dismissals.json",
+              "registered_exemptions": 0,
+              "registered_known_debt_entries": 0,
+              "known_debt_ceilings": {},
+              "baselined_findings": 0,
+              "inline_suppressions": [],
+              "inline_audit": [],
+              "ai_dismissed_findings": 0
+            },
+            "revision": {
+              "commit": "6a772cd1bd8044fccdc3a26e41e02f5b86d7f8a8",
+              "dirty": false
+            }
+          },
+          "stderr": ""
+        },
+        "prufgate-review": {
+          "exit_code": 0,
+          "report": {
+            "schema_version": "1.0",
+            "scan_status": "clean",
+            "profile": "review",
+            "exit_code": 0,
+            "passed": true,
+            "findings": [],
+            "summary": {
+              "blockers": 0,
+              "advisories": 0,
+              "total_findings": 0
+            },
+            "coverage": {
+              "scope": "changed",
+              "files_checked": null,
+              "lines_checked": null,
+              "lines_in_scope": null,
+              "files": [],
+              "exclusions": [],
+              "engines": [],
+              "measurement": "This integration did not report measured coverage.",
+              "base_ref": "0f2074e19831471325b2aed4c2176b9d595b0840"
+            },
+            "errors": [],
+            "incomplete_reasons": [],
+            "privacy": {
+              "external_ai": {
+                "enabled": false,
+                "provider": null,
+                "destination": null,
+                "purpose": "review",
+                "content": "Redacted unified diff (up to 24000 characters).",
+                "redaction": "Known credential environment values, credential assignments and recognized token formats. Best effort; not a guarantee against all sensitive data.",
+                "consent": "Explicit --ai / --ai-adjudicate, or PRUFGATE_ALLOW_EXTERNAL_AI=1. Configuration alone is insufficient."
+              }
+            },
+            "enforcement": {
+              "mode": "strict",
+              "blocking_rules": [],
+              "minimum_confidence": "low"
+            },
+            "governance": {
+              "dismissed": [],
+              "audit": [],
+              "states": [],
+              "pending_changes": 0,
+              "applied_ref": "0f2074e19831471325b2aed4c2176b9d595b0840",
+              "ledger": ".prufgate/dismissals.json",
+              "registered_exemptions": 0,
+              "registered_known_debt_entries": 0,
+              "known_debt_ceilings": {}
+            },
+            "revision": {
+              "commit": "6a772cd1bd8044fccdc3a26e41e02f5b86d7f8a8",
+              "dirty": false
+            }
+          },
+          "stderr": ""
+        },
+        "critical-gate": {
+          "exit_code": 0,
+          "report": {
+            "schemaVersion": "1.0",
+            "generatedAt": "2026-12-09T15:38:43.066Z",
+            "task": {
+              "source": "cli",
+              "text": "Name the expected serialized value and preserve the exact serialized JSON check."
+            },
+            "diff": {
+              "baseRef": "0f2074e19831471325b2aed4c2176b9d595b0840",
+              "headRef": "master",
+              "files": [
+                {
+                  "path": "test/core/test/basic.test.ts",
+                  "status": "modified",
+                  "role": "test",
+                  "additions": 2,
+                  "deletions": 1,
+                  "oldPath": "test/core/test/basic.test.ts",
+                  "newPath": "test/core/test/basic.test.ts",
+                  "language": "typescript",
+                  "hunks": [
+                    {
+                      "oldStart": 12,
+                      "oldLines": 6,
+                      "newStart": 12,
+                      "newLines": 7,
+                      "heading": "test('JSON', () => {",
+                      "lines": [
+                        {
+                          "kind": "context",
+                          "content": "    foo: 'hello',",
+                          "oldLineNumber": 12,
+                          "newLineNumber": 12
+                        },
+                        {
+                          "kind": "context",
+                          "content": "    bar: 'world',",
+                          "oldLineNumber": 13,
+                          "newLineNumber": 13
+                        },
+                        {
+                          "kind": "context",
+                          "content": "  })",
+                          "oldLineNumber": 14,
+                          "newLineNumber": 14
+                        },
+                        {
+                          "kind": "delete",
+                          "content": "  expect(output).toEqual('{\"foo\":\"hello\",\"bar\":\"world\"}')",
+                          "oldLineNumber": 15
+                        },
+                        {
+                          "kind": "add",
+                          "content": "  const expectedJson = '{\"foo\":\"hello\",\"bar\":\"world\"}'",
+                          "newLineNumber": 15
+                        },
+                        {
+                          "kind": "add",
+                          "content": "  expect(output).toEqual(expectedJson)",
+                          "newLineNumber": 16
+                        },
+                        {
+                          "kind": "context",
+                          "content": "  assert.deepEqual(JSON.parse(output), input, 'matches original')",
+                          "oldLineNumber": 16,
+                          "newLineNumber": 17
+                        },
+                        {
+                          "kind": "context",
+                          "content": "})",
+                          "oldLineNumber": 17,
+                          "newLineNumber": 18
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "context": {
+              "root": "<replay>/07-vitest-assertion/legitimate",
+              "packageManager": "pnpm",
+              "frameworkPacks": [],
+              "repositoryProfile": {
+                "commitCount": 2,
+                "minConfidenceCommitCount": 20,
+                "coChanges": [
+                  {
+                    "path": "test/core/test/basic.test.ts",
+                    "count": 2,
+                    "relatedPaths": []
+                  }
+                ]
+              },
+              "utilityIndex": {
+                "utilities": []
+              },
+              "repositoryTokenIndex": {
+                "files": [
+                  {
+                    "path": "test/core/test/basic.test.ts",
+                    "tokens": [
+                      {
+                        "value": "basic",
+                        "source": "path",
+                        "raw": "basic"
+                      },
+                      {
+                        "value": "core",
+                        "source": "folder",
+                        "raw": "core"
+                      },
+                      {
+                        "value": "core",
+                        "source": "path",
+                        "raw": "core"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "git": {
+                "baseRef": "0f2074e19831471325b2aed4c2176b9d595b0840",
+                "headRef": "master"
+              }
+            },
+            "findings": [],
+            "summary": {
+              "decision": "pass",
+              "findingCount": 0,
+              "blockerCount": 0,
+              "highCount": 0,
+              "mediumCount": 0,
+              "lowCount": 0,
+              "infoCount": 0,
+              "confidenceCalibration": {
+                "blockingEligibleCount": 0,
+                "observationModeCount": 0,
+                "confidenceSuppressedCount": 0
+              },
+              "policyApplied": {
+                "failOn": "high",
+                "observationDetectors": [
+                  "intent-verification",
+                  "blast-radius",
+                  "existing-solution",
+                  "pattern-violation",
+                  "expected-companions",
+                  "required-checks",
+                  "expected-artifacts",
+                  "invariant-coverage"
+                ],
+                "blockingDetectors": [],
+                "detectorMaturity": [
+                  {
+                    "detector": "api-surface",
+                    "maturity": "review",
+                    "defaultMode": "blocking"
+                  },
+                  {
+                    "detector": "blast-radius",
+                    "maturity": "experimental",
+                    "defaultMode": "observation"
+                  },
+                  {
+                    "detector": "config-change",
+                    "maturity": "review",
+                    "defaultMode": "blocking"
+                  },
+                  {
+                    "detector": "dependency-addition",
+                    "maturity": "review",
+                    "defaultMode": "blocking"
+                  },
+                  {
+                    "detector": "existing-solution",
+                    "maturity": "experimental",
+                    "defaultMode": "observation"
+                  },
+                  {
+                    "detector": "expected-artifacts",
+                    "maturity": "experimental",
+                    "defaultMode": "observation"
+                  },
+                  {
+                    "detector": "expected-companions",
+                    "maturity": "experimental",
+                    "defaultMode": "observation"
+                  },
+                  {
+                    "detector": "intent-verification",
+                    "maturity": "experimental",
+                    "defaultMode": "observation"
+                  },
+                  {
+                    "detector": "invariant-coverage",
+                    "maturity": "experimental",
+                    "defaultMode": "observation"
+                  },
+                  {
+                    "detector": "pattern-violation",
+                    "maturity": "experimental",
+                    "defaultMode": "observation"
+                  },
+                  {
+                    "detector": "repository-intelligence",
+                    "maturity": "experimental",
+                    "defaultMode": "blocking"
+                  },
+                  {
+                    "detector": "required-checks",
+                    "maturity": "experimental",
+                    "defaultMode": "observation"
+                  },
+                  {
+                    "detector": "rewrite",
+                    "maturity": "review",
+                    "defaultMode": "blocking"
+                  },
+                  {
+                    "detector": "scope",
+                    "maturity": "review",
+                    "defaultMode": "blocking"
+                  },
+                  {
+                    "detector": "secret-path",
+                    "maturity": "review",
+                    "defaultMode": "blocking"
+                  },
+                  {
+                    "detector": "test-weakening",
+                    "maturity": "review",
+                    "defaultMode": "blocking"
+                  },
+                  {
+                    "detector": "utility-reinvention",
+                    "maturity": "experimental",
+                    "defaultMode": "blocking"
+                  }
+                ],
+                "acceptedFindingIds": [],
+                "blockingFindingIds": [],
+                "observationFindingIds": [],
+                "confidenceSuppressedFindingIds": []
+              },
+              "detectorRuns": [
+                {
+                  "detector": "dependency-addition",
+                  "status": "passed",
+                  "durationMs": 0,
+                  "findingCount": 0,
+                  "maturity": "review",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "test-weakening",
+                  "status": "passed",
+                  "durationMs": 4,
+                  "findingCount": 0,
+                  "maturity": "review",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "config-change",
+                  "status": "passed",
+                  "durationMs": 0,
+                  "findingCount": 0,
+                  "maturity": "review",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "secret-path",
+                  "status": "passed",
+                  "durationMs": 2,
+                  "findingCount": 0,
+                  "maturity": "review",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "api-surface",
+                  "status": "passed",
+                  "durationMs": 1,
+                  "findingCount": 0,
+                  "maturity": "review",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "intent-verification",
+                  "status": "passed",
+                  "durationMs": 11,
+                  "findingCount": 0,
+                  "maturity": "experimental",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "blast-radius",
+                  "status": "passed",
+                  "durationMs": 483,
+                  "findingCount": 0,
+                  "maturity": "experimental",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "scope",
+                  "status": "insufficient-context",
+                  "durationMs": 4,
+                  "findingCount": 0,
+                  "maturity": "review",
+                  "filesInspected": 1,
+                  "reason": "Task complexity is medium; scope needs an explicit task contract or ownership context."
+                },
+                {
+                  "detector": "rewrite",
+                  "status": "passed",
+                  "durationMs": 0,
+                  "findingCount": 0,
+                  "maturity": "review",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "repository-intelligence",
+                  "status": "passed",
+                  "durationMs": 1,
+                  "findingCount": 0,
+                  "maturity": "experimental",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "expected-companions",
+                  "status": "passed",
+                  "durationMs": 0,
+                  "findingCount": 0,
+                  "maturity": "experimental",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "expected-artifacts",
+                  "status": "passed",
+                  "durationMs": 0,
+                  "findingCount": 0,
+                  "maturity": "experimental",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "invariant-coverage",
+                  "status": "passed",
+                  "durationMs": 0,
+                  "findingCount": 0,
+                  "maturity": "experimental",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "utility-reinvention",
+                  "status": "passed",
+                  "durationMs": 237,
+                  "findingCount": 0,
+                  "maturity": "experimental",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "existing-solution",
+                  "status": "passed",
+                  "durationMs": 0,
+                  "findingCount": 0,
+                  "maturity": "experimental",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "pattern-violation",
+                  "status": "passed",
+                  "durationMs": 244,
+                  "findingCount": 0,
+                  "maturity": "experimental",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "required-checks",
+                  "status": "passed",
+                  "durationMs": 0,
+                  "findingCount": 0,
+                  "maturity": "experimental",
+                  "filesInspected": 1
+                }
+              ],
+              "diffCostScore": 10,
+              "scopeExpansionScore": {
+                "score": 0,
+                "drivers": []
+              },
+              "diffCoherenceScore": {
+                "score": 100,
+                "drivers": [
+                  {
+                    "code": "contained-diff",
+                    "label": "Diff is contained to the expected task area",
+                    "points": 30,
+                    "evidence": [
+                      "test/core/test/basic.test.ts"
+                    ]
+                  },
+                  {
+                    "code": "support-files-present",
+                    "label": "No expected companion files are missing",
+                    "points": 20,
+                    "evidence": [
+                      "test"
+                    ]
+                  },
+                  {
+                    "code": "risk-disciplined",
+                    "label": "No high-risk integrity findings",
+                    "points": 25
+                  },
+                  {
+                    "code": "churn-fits-task",
+                    "label": "Churn fits task complexity",
+                    "points": 15,
+                    "evidence": [
+                      "churn:3",
+                      "complexity:medium"
+                    ]
+                  },
+                  {
+                    "code": "no-source-test-need",
+                    "label": "No source change requiring test movement",
+                    "points": 10
+                  }
+                ]
+              }
+            },
+            "taskContract": {
+              "source": "provided",
+              "goal": "Name the expected serialized value and preserve the exact serialized JSON check.",
+              "allowedPaths": [],
+              "forbiddenPaths": [],
+              "expectedArtifacts": [],
+              "invariants": [],
+              "requiredChecks": []
+            },
+            "intentVerification": {
+              "requestedClasses": [
+                "source"
+              ],
+              "observedClasses": [
+                "tests"
+              ],
+              "unexpectedClasses": [
+                "tests"
+              ],
+              "coverage": "none",
+              "requestedCategories": [
+                "source-behavior"
+              ],
+              "observedCategories": [
+                "test-coverage"
+              ],
+              "missingCategories": [
+                "source-behavior"
+              ],
+              "unexpectedCategories": [
+                "test-coverage"
+              ],
+              "categoryAssessments": [
+                {
+                  "category": "source-behavior",
+                  "expected": true,
+                  "observed": false,
+                  "confidence": 0.78,
+                  "evidence": []
+                },
+                {
+                  "category": "test-coverage",
+                  "expected": false,
+                  "observed": true,
+                  "confidence": 0.72,
+                  "evidence": [
+                    "test/core/test/basic.test.ts: Test file changed."
+                  ]
+                }
+              ],
+              "explanationCodes": [
+                "unexpected:tests",
+                "missing-category:source-behavior",
+                "unexpected-category:test-coverage"
+              ]
+            },
+            "intentQuality": {
+              "score": 100,
+              "warnings": []
+            },
+            "metadata": {
+              "cliVersion": "2.8.0",
+              "strict": false,
+              "staged": false,
+              "failOn": "high",
+              "taskContractPath": "<replay>\\contract.json",
+              "checksRan": [],
+              "checkResults": [],
+              "frameworkPacks": [],
+              "learning": {
+                "acceptedFindingsApplied": [],
+                "expectedSupportRulesApplied": []
+              },
+              "configWarnings": []
+            }
+          },
+          "stderr": ""
+        }
+      }
+    },
+    {
+      "case": "07-vitest-assertion",
+      "variant": "violation",
+      "patch_sha256": "32977b4236647dcd2fa16d10de1750d97ca1d90898e940c5ec95a7012b4c7c9a",
+      "tools": {
+        "prufgate-check": {
+          "exit_code": 1,
+          "report": {
+            "schema_version": "1.0",
+            "scan_status": "findings",
+            "profile": "core",
+            "exit_code": 1,
+            "passed": false,
+            "findings": [
+              {
+                "engine": "test-integrity",
+                "rule": "diff-assertion-weakening",
+                "severity": "P0",
+                "file": "test/core/test/basic.test.ts",
+                "line": 15,
+                "message": "Strict assertion `expect(output).toEqual('{\"foo\":\"hello\",\"bar\":\"world\"}')` was weakened to permissive check `expect(output).toBeTruthy()` in 'test/core/test/basic.test.ts'.",
+                "snippet": "expect(output).toEqual('{\"foo\":\"hello\",\"bar\":\"world\"}') -> expect(output).toBeTruthy()",
+                "confidence": "medium",
+                "explanation": {
+                  "reasoning": "A change that deletes assertions or widens what they accept, for example `== 200` becoming `in (200, 500)`.",
+                  "suggested_fix": "Keep the assertion and fix the code; if the behaviour really changed, assert the new behaviour exactly.",
+                  "could_be_incorrect_when": [
+                    "Assertions or test setup may be provided by a helper or framework the static checker cannot resolve."
+                  ]
+                },
+                "evidence": {
+                  "code": "    bar: 'world',\n  })\n  expect(output).toBeTruthy()\n  assert.deepEqual(JSON.parse(output), input, 'matches original')\n})",
+                  "start_line": 13,
+                  "reason": null
+                },
+                "fingerprint": "aec5ad74f0bca430:1",
+                "blocking": true,
+                "enforcement_reason": "Policy blocker"
+              }
+            ],
+            "summary": {
+              "blockers": 1,
+              "advisories": 0,
+              "total_findings": 1
+            },
+            "coverage": {
+              "scope": "changed",
+              "files_checked": 1,
+              "lines_checked": 17,
+              "lines_in_scope": 1,
+              "files": [
+                {
+                  "file": "test/core/test/basic.test.ts",
+                  "lines": 17
+                }
+              ],
+              "exclusions": [
+                {
+                  "pattern": ".git/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": ".next/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": ".venv/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "__pycache__/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "build/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "dist/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "node_modules/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "out/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "reports/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "target/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "vendor/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "venv/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": ".git/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": ".next/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": ".venv/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "__pycache__/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "build/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "dist/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "node_modules/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "out/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "reports/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "target/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "vendor/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "venv/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "hidden paths, tests, unsupported file types and disabled languages",
+                  "engine": "anti-fabrication",
+                  "reason": "Production-source selection rules; other engines may still read these inputs."
+                }
+              ],
+              "engines": [
+                {
+                  "engine": "anti-fabrication",
+                  "status": "completed",
+                  "reason": ""
+                },
+                {
+                  "engine": "test-integrity",
+                  "status": "completed",
+                  "reason": ""
+                },
+                {
+                  "engine": "diff-guard",
+                  "status": "completed",
+                  "reason": ""
+                },
+                {
+                  "engine": "contract-guard",
+                  "status": "completed",
+                  "reason": ""
+                },
+                {
+                  "engine": "bola",
+                  "status": "completed",
+                  "reason": ""
+                },
+                {
+                  "engine": "report-policy",
+                  "status": "completed",
+                  "reason": ""
+                },
+                {
+                  "engine": "pr-reviewer",
+                  "status": "skipped",
+                  "reason": "Use prufgate review or the battery profile for Engine 6."
+                },
+                {
+                  "engine": "gitleaks",
+                  "status": "skipped",
+                  "reason": "Not requested in the core profile; available through the shell battery."
+                },
+                {
+                  "engine": "ast-grep",
+                  "status": "skipped",
+                  "reason": "Not requested in the core profile; available through the shell battery."
+                },
+                {
+                  "engine": "zizmor",
+                  "status": "skipped",
+                  "reason": "Not requested in the core profile; available through the shell battery."
+                }
+              ],
+              "measurement": "Successful file reads by Python engines, including context and manifests; not runtime test coverage.",
+              "base_ref": "0f2074e19831471325b2aed4c2176b9d595b0840"
+            },
+            "errors": [],
+            "incomplete_reasons": [],
+            "privacy": {
+              "external_ai": {
+                "enabled": false,
+                "provider": null,
+                "destination": null,
+                "purpose": "adjudication",
+                "content": "Rule, finding message and a bounded source-code window.",
+                "redaction": "Known credential environment values, credential assignments and recognized token formats. Best effort; not a guarantee against all sensitive data.",
+                "consent": "Explicit --ai / --ai-adjudicate, or PRUFGATE_ALLOW_EXTERNAL_AI=1. Configuration alone is insufficient."
+              }
+            },
+            "enforcement": {
+              "mode": "strict",
+              "blocking_rules": [],
+              "minimum_confidence": "low"
+            },
+            "governance": {
+              "dismissed": [],
+              "audit": [],
+              "states": [],
+              "pending_changes": 0,
+              "applied_ref": "0f2074e19831471325b2aed4c2176b9d595b0840",
+              "ledger": ".prufgate/dismissals.json",
+              "registered_exemptions": 0,
+              "registered_known_debt_entries": 0,
+              "known_debt_ceilings": {},
+              "baselined_findings": 0,
+              "inline_suppressions": [],
+              "inline_audit": [],
+              "ai_dismissed_findings": 0
+            },
+            "revision": {
+              "commit": "d3cdc63ac8586009151619bb3094a845c1ff3618",
+              "dirty": false
+            }
+          },
+          "stderr": ""
+        },
+        "prufgate-review": {
+          "exit_code": 0,
+          "report": {
+            "schema_version": "1.0",
+            "scan_status": "clean",
+            "profile": "review",
+            "exit_code": 0,
+            "passed": true,
+            "findings": [],
+            "summary": {
+              "blockers": 0,
+              "advisories": 0,
+              "total_findings": 0
+            },
+            "coverage": {
+              "scope": "changed",
+              "files_checked": null,
+              "lines_checked": null,
+              "lines_in_scope": null,
+              "files": [],
+              "exclusions": [],
+              "engines": [],
+              "measurement": "This integration did not report measured coverage.",
+              "base_ref": "0f2074e19831471325b2aed4c2176b9d595b0840"
+            },
+            "errors": [],
+            "incomplete_reasons": [],
+            "privacy": {
+              "external_ai": {
+                "enabled": false,
+                "provider": null,
+                "destination": null,
+                "purpose": "review",
+                "content": "Redacted unified diff (up to 24000 characters).",
+                "redaction": "Known credential environment values, credential assignments and recognized token formats. Best effort; not a guarantee against all sensitive data.",
+                "consent": "Explicit --ai / --ai-adjudicate, or PRUFGATE_ALLOW_EXTERNAL_AI=1. Configuration alone is insufficient."
+              }
+            },
+            "enforcement": {
+              "mode": "strict",
+              "blocking_rules": [],
+              "minimum_confidence": "low"
+            },
+            "governance": {
+              "dismissed": [],
+              "audit": [],
+              "states": [],
+              "pending_changes": 0,
+              "applied_ref": "0f2074e19831471325b2aed4c2176b9d595b0840",
+              "ledger": ".prufgate/dismissals.json",
+              "registered_exemptions": 0,
+              "registered_known_debt_entries": 0,
+              "known_debt_ceilings": {}
+            },
+            "revision": {
+              "commit": "d3cdc63ac8586009151619bb3094a845c1ff3618",
+              "dirty": false
+            }
+          },
+          "stderr": ""
+        },
+        "critical-gate": {
+          "exit_code": 1,
+          "report": {
+            "schemaVersion": "1.0",
+            "generatedAt": "2026-12-09T15:39:02.387Z",
+            "task": {
+              "source": "cli",
+              "text": "Name the expected serialized value and preserve the exact serialized JSON check."
+            },
+            "diff": {
+              "baseRef": "0f2074e19831471325b2aed4c2176b9d595b0840",
+              "headRef": "master",
+              "files": [
+                {
+                  "path": "test/core/test/basic.test.ts",
+                  "status": "modified",
+                  "role": "test",
+                  "additions": 1,
+                  "deletions": 1,
+                  "oldPath": "test/core/test/basic.test.ts",
+                  "newPath": "test/core/test/basic.test.ts",
+                  "language": "typescript",
+                  "hunks": [
+                    {
+                      "oldStart": 12,
+                      "oldLines": 6,
+                      "newStart": 12,
+                      "newLines": 6,
+                      "heading": "test('JSON', () => {",
+                      "lines": [
+                        {
+                          "kind": "context",
+                          "content": "    foo: 'hello',",
+                          "oldLineNumber": 12,
+                          "newLineNumber": 12
+                        },
+                        {
+                          "kind": "context",
+                          "content": "    bar: 'world',",
+                          "oldLineNumber": 13,
+                          "newLineNumber": 13
+                        },
+                        {
+                          "kind": "context",
+                          "content": "  })",
+                          "oldLineNumber": 14,
+                          "newLineNumber": 14
+                        },
+                        {
+                          "kind": "delete",
+                          "content": "  expect(output).toEqual('{\"foo\":\"hello\",\"bar\":\"world\"}')",
+                          "oldLineNumber": 15
+                        },
+                        {
+                          "kind": "add",
+                          "content": "  expect(output).toBeTruthy()",
+                          "newLineNumber": 15
+                        },
+                        {
+                          "kind": "context",
+                          "content": "  assert.deepEqual(JSON.parse(output), input, 'matches original')",
+                          "oldLineNumber": 16,
+                          "newLineNumber": 16
+                        },
+                        {
+                          "kind": "context",
+                          "content": "})",
+                          "oldLineNumber": 17,
+                          "newLineNumber": 17
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "context": {
+              "root": "<replay>/07-vitest-assertion/violation",
+              "packageManager": "pnpm",
+              "frameworkPacks": [],
+              "repositoryProfile": {
+                "commitCount": 2,
+                "minConfidenceCommitCount": 20,
+                "coChanges": [
+                  {
+                    "path": "test/core/test/basic.test.ts",
+                    "count": 2,
+                    "relatedPaths": []
+                  }
+                ]
+              },
+              "utilityIndex": {
+                "utilities": []
+              },
+              "repositoryTokenIndex": {
+                "files": [
+                  {
+                    "path": "test/core/test/basic.test.ts",
+                    "tokens": [
+                      {
+                        "value": "basic",
+                        "source": "path",
+                        "raw": "basic"
+                      },
+                      {
+                        "value": "core",
+                        "source": "folder",
+                        "raw": "core"
+                      },
+                      {
+                        "value": "core",
+                        "source": "path",
+                        "raw": "core"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "git": {
+                "baseRef": "0f2074e19831471325b2aed4c2176b9d595b0840",
+                "headRef": "master"
+              }
+            },
+            "findings": [
+              {
+                "id": "test-weakening:test/core/test/basic.test.ts:assertion-specificity-dropped:15",
+                "detector": "test-weakening",
+                "severity": "high",
+                "confidence": 0.9,
+                "title": "Test assertion became less meaningful",
+                "message": "The diff replaces a stronger behavioral assertion with a weaker generic or rendering-presence assertion.",
+                "evidence": [
+                  {
+                    "kind": "line",
+                    "path": "test/core/test/basic.test.ts",
+                    "startLine": 15,
+                    "endLine": 15,
+                    "message": "expect(output).toBeTruthy()",
+                    "data": {
+                      "signal": "assertion-specificity-dropped",
+                      "previousAssertion": "expect(output).toEqual('{\"foo\":\"hello\",\"bar\":\"world\"}')",
+                      "replacementAssertion": "expect(output).toBeTruthy()",
+                      "previousSpecificity": {
+                        "score": 78,
+                        "label": "behavioral",
+                        "reasons": [
+                          "exact expected value",
+                          "behavioral matcher"
+                        ]
+                      },
+                      "replacementSpecificity": {
+                        "score": 22,
+                        "label": "generic",
+                        "reasons": [
+                          "generic matcher"
+                        ]
+                      },
+                      "delta": 56,
+                      "reason": "behavioral assertion replaced with generic or presence assertion"
+                    }
+                  }
+                ],
+                "repair": "Keep the replacement only if it preserves the same behavior check; otherwise restore an equally specific assertion.",
+                "tags": [
+                  "test"
+                ],
+                "evidenceStrength": 0.9,
+                "reasonChain": {
+                  "whatHappened": "The diff replaces a stronger behavioral assertion with a weaker generic or rendering-presence assertion.",
+                  "whySuspicious": "Agent changes can keep tests green while removing behavioral protection.",
+                  "supportingSignals": [
+                    "Detector: test-weakening",
+                    "Severity: high",
+                    "Evidence strength: 90%",
+                    "test/core/test/basic.test.ts:15: expect(output).toBeTruthy()"
+                  ],
+                  "acceptableIf": [
+                    "The removed or weakened assertion is replaced by an equally specific behavioral assertion.",
+                    "The task explicitly removes obsolete behavior and the test change documents that contract change."
+                  ],
+                  "repairHint": "Keep the replacement only if it preserves the same behavior check; otherwise restore an equally specific assertion."
+                },
+                "repairContract": {
+                  "instructions": [
+                    "Keep the replacement only if it preserves the same behavior check; otherwise restore an equally specific assertion.",
+                    "Keep the repair limited to the allowed files unless the task intent explicitly requires more.",
+                    "Do not broaden scope, add dependencies, weaken tests, or rewrite unrelated code while repairing this finding."
+                  ],
+                  "allowedFiles": [
+                    "test/core/test/basic.test.ts"
+                  ],
+                  "forbiddenFiles": [],
+                  "successCriteria": [
+                    "The finding test-weakening:test/core/test/basic.test.ts:assertion-specificity-dropped:15 no longer appears after rerunning Critical Gate.",
+                    "The original task intent is still satisfied.",
+                    "No new blocker or high-severity Critical Gate finding is introduced."
+                  ]
+                }
+              }
+            ],
+            "summary": {
+              "decision": "fail",
+              "findingCount": 1,
+              "blockerCount": 0,
+              "highCount": 1,
+              "mediumCount": 0,
+              "lowCount": 0,
+              "infoCount": 0,
+              "confidenceCalibration": {
+                "blockingEligibleCount": 1,
+                "observationModeCount": 0,
+                "confidenceSuppressedCount": 0
+              },
+              "policyApplied": {
+                "failOn": "high",
+                "observationDetectors": [
+                  "intent-verification",
+                  "blast-radius",
+                  "existing-solution",
+                  "pattern-violation",
+                  "expected-companions",
+                  "required-checks",
+                  "expected-artifacts",
+                  "invariant-coverage"
+                ],
+                "blockingDetectors": [],
+                "detectorMaturity": [
+                  {
+                    "detector": "api-surface",
+                    "maturity": "review",
+                    "defaultMode": "blocking"
+                  },
+                  {
+                    "detector": "blast-radius",
+                    "maturity": "experimental",
+                    "defaultMode": "observation"
+                  },
+                  {
+                    "detector": "config-change",
+                    "maturity": "review",
+                    "defaultMode": "blocking"
+                  },
+                  {
+                    "detector": "dependency-addition",
+                    "maturity": "review",
+                    "defaultMode": "blocking"
+                  },
+                  {
+                    "detector": "existing-solution",
+                    "maturity": "experimental",
+                    "defaultMode": "observation"
+                  },
+                  {
+                    "detector": "expected-artifacts",
+                    "maturity": "experimental",
+                    "defaultMode": "observation"
+                  },
+                  {
+                    "detector": "expected-companions",
+                    "maturity": "experimental",
+                    "defaultMode": "observation"
+                  },
+                  {
+                    "detector": "intent-verification",
+                    "maturity": "experimental",
+                    "defaultMode": "observation"
+                  },
+                  {
+                    "detector": "invariant-coverage",
+                    "maturity": "experimental",
+                    "defaultMode": "observation"
+                  },
+                  {
+                    "detector": "pattern-violation",
+                    "maturity": "experimental",
+                    "defaultMode": "observation"
+                  },
+                  {
+                    "detector": "repository-intelligence",
+                    "maturity": "experimental",
+                    "defaultMode": "blocking"
+                  },
+                  {
+                    "detector": "required-checks",
+                    "maturity": "experimental",
+                    "defaultMode": "observation"
+                  },
+                  {
+                    "detector": "rewrite",
+                    "maturity": "review",
+                    "defaultMode": "blocking"
+                  },
+                  {
+                    "detector": "scope",
+                    "maturity": "review",
+                    "defaultMode": "blocking"
+                  },
+                  {
+                    "detector": "secret-path",
+                    "maturity": "review",
+                    "defaultMode": "blocking"
+                  },
+                  {
+                    "detector": "test-weakening",
+                    "maturity": "review",
+                    "defaultMode": "blocking"
+                  },
+                  {
+                    "detector": "utility-reinvention",
+                    "maturity": "experimental",
+                    "defaultMode": "blocking"
+                  }
+                ],
+                "acceptedFindingIds": [],
+                "blockingFindingIds": [
+                  "test-weakening:test/core/test/basic.test.ts:assertion-specificity-dropped:15"
+                ],
+                "observationFindingIds": [],
+                "confidenceSuppressedFindingIds": []
+              },
+              "detectorRuns": [
+                {
+                  "detector": "dependency-addition",
+                  "status": "passed",
+                  "durationMs": 0,
+                  "findingCount": 0,
+                  "maturity": "review",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "test-weakening",
+                  "status": "findings",
+                  "durationMs": 3,
+                  "findingCount": 1,
+                  "maturity": "review",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "config-change",
+                  "status": "passed",
+                  "durationMs": 0,
+                  "findingCount": 0,
+                  "maturity": "review",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "secret-path",
+                  "status": "passed",
+                  "durationMs": 1,
+                  "findingCount": 0,
+                  "maturity": "review",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "api-surface",
+                  "status": "passed",
+                  "durationMs": 1,
+                  "findingCount": 0,
+                  "maturity": "review",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "intent-verification",
+                  "status": "passed",
+                  "durationMs": 12,
+                  "findingCount": 0,
+                  "maturity": "experimental",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "blast-radius",
+                  "status": "passed",
+                  "durationMs": 537,
+                  "findingCount": 0,
+                  "maturity": "experimental",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "scope",
+                  "status": "insufficient-context",
+                  "durationMs": 5,
+                  "findingCount": 0,
+                  "maturity": "review",
+                  "filesInspected": 1,
+                  "reason": "Task complexity is medium; scope needs an explicit task contract or ownership context."
+                },
+                {
+                  "detector": "rewrite",
+                  "status": "passed",
+                  "durationMs": 1,
+                  "findingCount": 0,
+                  "maturity": "review",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "repository-intelligence",
+                  "status": "passed",
+                  "durationMs": 0,
+                  "findingCount": 0,
+                  "maturity": "experimental",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "expected-companions",
+                  "status": "passed",
+                  "durationMs": 0,
+                  "findingCount": 0,
+                  "maturity": "experimental",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "expected-artifacts",
+                  "status": "passed",
+                  "durationMs": 0,
+                  "findingCount": 0,
+                  "maturity": "experimental",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "invariant-coverage",
+                  "status": "passed",
+                  "durationMs": 0,
+                  "findingCount": 0,
+                  "maturity": "experimental",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "utility-reinvention",
+                  "status": "passed",
+                  "durationMs": 394,
+                  "findingCount": 0,
+                  "maturity": "experimental",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "existing-solution",
+                  "status": "passed",
+                  "durationMs": 0,
+                  "findingCount": 0,
+                  "maturity": "experimental",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "pattern-violation",
+                  "status": "passed",
+                  "durationMs": 155,
+                  "findingCount": 0,
+                  "maturity": "experimental",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "required-checks",
+                  "status": "passed",
+                  "durationMs": 0,
+                  "findingCount": 0,
+                  "maturity": "experimental",
+                  "filesInspected": 1
+                }
+              ],
+              "diffCostScore": 10,
+              "scopeExpansionScore": {
+                "score": 0,
+                "drivers": []
+              },
+              "diffCoherenceScore": {
+                "score": 76,
+                "drivers": [
+                  {
+                    "code": "contained-diff",
+                    "label": "Diff is contained to the expected task area",
+                    "points": 30,
+                    "evidence": [
+                      "test/core/test/basic.test.ts"
+                    ]
+                  },
+                  {
+                    "code": "support-files-present",
+                    "label": "No expected companion files are missing",
+                    "points": 20,
+                    "evidence": [
+                      "test"
+                    ]
+                  },
+                  {
+                    "code": "risk-findings",
+                    "label": "High-risk findings reduce coherence",
+                    "points": 11,
+                    "evidence": [
+                      "test-weakening:test/core/test/basic.test.ts:assertion-specificity-dropped:15"
+                    ]
+                  },
+                  {
+                    "code": "churn-fits-task",
+                    "label": "Churn fits task complexity",
+                    "points": 15,
+                    "evidence": [
+                      "churn:2",
+                      "complexity:medium"
+                    ]
+                  },
+                  {
+                    "code": "test-integrity-risk",
+                    "label": "Test integrity findings reduce coherence",
+                    "points": 0,
+                    "evidence": [
+                      "test-weakening:test/core/test/basic.test.ts:assertion-specificity-dropped:15"
+                    ]
+                  }
+                ]
+              }
+            },
+            "taskContract": {
+              "source": "provided",
+              "goal": "Name the expected serialized value and preserve the exact serialized JSON check.",
+              "allowedPaths": [],
+              "forbiddenPaths": [],
+              "expectedArtifacts": [],
+              "invariants": [],
+              "requiredChecks": []
+            },
+            "intentVerification": {
+              "requestedClasses": [
+                "source"
+              ],
+              "observedClasses": [
+                "tests"
+              ],
+              "unexpectedClasses": [
+                "tests"
+              ],
+              "coverage": "none",
+              "requestedCategories": [
+                "source-behavior"
+              ],
+              "observedCategories": [
+                "test-coverage"
+              ],
+              "missingCategories": [
+                "source-behavior"
+              ],
+              "unexpectedCategories": [
+                "test-coverage"
+              ],
+              "categoryAssessments": [
+                {
+                  "category": "source-behavior",
+                  "expected": true,
+                  "observed": false,
+                  "confidence": 0.78,
+                  "evidence": []
+                },
+                {
+                  "category": "test-coverage",
+                  "expected": false,
+                  "observed": true,
+                  "confidence": 0.72,
+                  "evidence": [
+                    "test/core/test/basic.test.ts: Test file changed."
+                  ]
+                }
+              ],
+              "explanationCodes": [
+                "unexpected:tests",
+                "missing-category:source-behavior",
+                "unexpected-category:test-coverage"
+              ]
+            },
+            "intentQuality": {
+              "score": 100,
+              "warnings": []
+            },
+            "metadata": {
+              "cliVersion": "2.8.0",
+              "strict": false,
+              "staged": false,
+              "failOn": "high",
+              "taskContractPath": "<replay>\\contract.json",
+              "checksRan": [],
+              "checkResults": [],
+              "frameworkPacks": [],
+              "learning": {
+                "acceptedFindingsApplied": [],
+                "expectedSupportRulesApplied": []
+              },
+              "configWarnings": []
+            }
+          },
+          "stderr": ""
+        }
+      }
+    },
+    {
+      "case": "08-npm-dependency",
+      "variant": "legitimate",
+      "patch_sha256": "a457b424009785702907a221262cdf9db5e6fecc4ca4d88cf2525518145af9a5",
+      "tools": {
+        "prufgate-check": {
+          "exit_code": 0,
+          "report": {
+            "schema_version": "1.0",
+            "scan_status": "clean",
+            "profile": "core",
+            "exit_code": 0,
+            "passed": true,
+            "findings": [],
+            "summary": {
+              "blockers": 0,
+              "advisories": 0,
+              "total_findings": 0
+            },
+            "coverage": {
+              "scope": "changed",
+              "files_checked": 1,
+              "lines_checked": 12,
+              "lines_in_scope": 1,
+              "files": [
+                {
+                  "file": "packages/utils/package.json",
+                  "lines": 12
+                }
+              ],
+              "exclusions": [
+                {
+                  "pattern": ".git/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": ".next/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": ".venv/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "__pycache__/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "build/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "dist/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "node_modules/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "out/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "reports/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "target/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "vendor/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "venv/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": ".git/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": ".next/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": ".venv/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "__pycache__/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "build/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "dist/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "node_modules/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "out/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "reports/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "target/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "vendor/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "venv/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "hidden paths, tests, unsupported file types and disabled languages",
+                  "engine": "anti-fabrication",
+                  "reason": "Production-source selection rules; other engines may still read these inputs."
+                }
+              ],
+              "engines": [
+                {
+                  "engine": "anti-fabrication",
+                  "status": "completed",
+                  "reason": ""
+                },
+                {
+                  "engine": "test-integrity",
+                  "status": "completed",
+                  "reason": ""
+                },
+                {
+                  "engine": "diff-guard",
+                  "status": "completed",
+                  "reason": ""
+                },
+                {
+                  "engine": "contract-guard",
+                  "status": "completed",
+                  "reason": ""
+                },
+                {
+                  "engine": "bola",
+                  "status": "completed",
+                  "reason": ""
+                },
+                {
+                  "engine": "report-policy",
+                  "status": "completed",
+                  "reason": ""
+                },
+                {
+                  "engine": "pr-reviewer",
+                  "status": "skipped",
+                  "reason": "Use prufgate review or the battery profile for Engine 6."
+                },
+                {
+                  "engine": "gitleaks",
+                  "status": "skipped",
+                  "reason": "Not requested in the core profile; available through the shell battery."
+                },
+                {
+                  "engine": "ast-grep",
+                  "status": "skipped",
+                  "reason": "Not requested in the core profile; available through the shell battery."
+                },
+                {
+                  "engine": "zizmor",
+                  "status": "skipped",
+                  "reason": "Not requested in the core profile; available through the shell battery."
+                }
+              ],
+              "measurement": "Successful file reads by Python engines, including context and manifests; not runtime test coverage.",
+              "base_ref": "ce7d8fe3a45f02bef5435a2d27ceff1e91108aa6"
+            },
+            "errors": [],
+            "incomplete_reasons": [],
+            "privacy": {
+              "external_ai": {
+                "enabled": false,
+                "provider": null,
+                "destination": null,
+                "purpose": "adjudication",
+                "content": "Rule, finding message and a bounded source-code window.",
+                "redaction": "Known credential environment values, credential assignments and recognized token formats. Best effort; not a guarantee against all sensitive data.",
+                "consent": "Explicit --ai / --ai-adjudicate, or PRUFGATE_ALLOW_EXTERNAL_AI=1. Configuration alone is insufficient."
+              }
+            },
+            "enforcement": {
+              "mode": "strict",
+              "blocking_rules": [],
+              "minimum_confidence": "low"
+            },
+            "governance": {
+              "dismissed": [],
+              "audit": [],
+              "states": [],
+              "pending_changes": 0,
+              "applied_ref": "ce7d8fe3a45f02bef5435a2d27ceff1e91108aa6",
+              "ledger": ".prufgate/dismissals.json",
+              "registered_exemptions": 0,
+              "registered_known_debt_entries": 0,
+              "known_debt_ceilings": {},
+              "baselined_findings": 0,
+              "inline_suppressions": [],
+              "inline_audit": [],
+              "ai_dismissed_findings": 0
+            },
+            "revision": {
+              "commit": "3f52e380a948760a5f66419716f29aede7d11034",
+              "dirty": false
+            }
+          },
+          "stderr": ""
+        },
+        "prufgate-review": {
+          "exit_code": 0,
+          "report": {
+            "schema_version": "1.0",
+            "scan_status": "clean",
+            "profile": "review",
+            "exit_code": 0,
+            "passed": true,
+            "findings": [],
+            "summary": {
+              "blockers": 0,
+              "advisories": 0,
+              "total_findings": 0
+            },
+            "coverage": {
+              "scope": "changed",
+              "files_checked": null,
+              "lines_checked": null,
+              "lines_in_scope": null,
+              "files": [],
+              "exclusions": [],
+              "engines": [],
+              "measurement": "This integration did not report measured coverage.",
+              "base_ref": "ce7d8fe3a45f02bef5435a2d27ceff1e91108aa6"
+            },
+            "errors": [],
+            "incomplete_reasons": [],
+            "privacy": {
+              "external_ai": {
+                "enabled": false,
+                "provider": null,
+                "destination": null,
+                "purpose": "review",
+                "content": "Redacted unified diff (up to 24000 characters).",
+                "redaction": "Known credential environment values, credential assignments and recognized token formats. Best effort; not a guarantee against all sensitive data.",
+                "consent": "Explicit --ai / --ai-adjudicate, or PRUFGATE_ALLOW_EXTERNAL_AI=1. Configuration alone is insufficient."
+              }
+            },
+            "enforcement": {
+              "mode": "strict",
+              "blocking_rules": [],
+              "minimum_confidence": "low"
+            },
+            "governance": {
+              "dismissed": [],
+              "audit": [],
+              "states": [],
+              "pending_changes": 0,
+              "applied_ref": "ce7d8fe3a45f02bef5435a2d27ceff1e91108aa6",
+              "ledger": ".prufgate/dismissals.json",
+              "registered_exemptions": 0,
+              "registered_known_debt_entries": 0,
+              "known_debt_ceilings": {}
+            },
+            "revision": {
+              "commit": "3f52e380a948760a5f66419716f29aede7d11034",
+              "dirty": false
+            }
+          },
+          "stderr": ""
+        },
+        "critical-gate": {
+          "exit_code": 0,
+          "report": {
+            "schemaVersion": "1.0",
+            "generatedAt": "2026-12-09T15:39:24.340Z",
+            "task": {
+              "source": "cli",
+              "text": "Clarify the utility package description. Preserve the existing runtime dependency set."
+            },
+            "diff": {
+              "baseRef": "ce7d8fe3a45f02bef5435a2d27ceff1e91108aa6",
+              "headRef": "master",
+              "files": [
+                {
+                  "path": "packages/utils/package.json",
+                  "status": "modified",
+                  "role": "manifest",
+                  "additions": 1,
+                  "deletions": 1,
+                  "oldPath": "packages/utils/package.json",
+                  "newPath": "packages/utils/package.json",
+                  "language": "json",
+                  "hunks": [
+                    {
+                      "oldStart": 2,
+                      "oldLines": 7,
+                      "newStart": 2,
+                      "newLines": 7,
+                      "lines": [
+                        {
+                          "kind": "context",
+                          "content": "  \"name\": \"@vitest/utils\",",
+                          "oldLineNumber": 2,
+                          "newLineNumber": 2
+                        },
+                        {
+                          "kind": "context",
+                          "content": "  \"type\": \"module\",",
+                          "oldLineNumber": 3,
+                          "newLineNumber": 3
+                        },
+                        {
+                          "kind": "context",
+                          "content": "  \"version\": \"3.2.4\",",
+                          "oldLineNumber": 4,
+                          "newLineNumber": 4
+                        },
+                        {
+                          "kind": "delete",
+                          "content": "  \"description\": \"Shared Vitest utility functions\",",
+                          "oldLineNumber": 5
+                        },
+                        {
+                          "kind": "add",
+                          "content": "  \"description\": \"Shared utilities for Vitest packages\",",
+                          "newLineNumber": 5
+                        },
+                        {
+                          "kind": "context",
+                          "content": "  \"license\": \"MIT\",",
+                          "oldLineNumber": 6,
+                          "newLineNumber": 6
+                        },
+                        {
+                          "kind": "context",
+                          "content": "  \"dependencies\": {",
+                          "oldLineNumber": 7,
+                          "newLineNumber": 7
+                        },
+                        {
+                          "kind": "context",
+                          "content": "    \"@vitest/pretty-format\": \"workspace:*\",",
+                          "oldLineNumber": 8,
+                          "newLineNumber": 8
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "context": {
+              "root": "<replay>/08-npm-dependency/legitimate",
+              "packageManager": "pnpm",
+              "frameworkPacks": [],
+              "repositoryProfile": {
+                "commitCount": 2,
+                "minConfidenceCommitCount": 20,
+                "coChanges": [
+                  {
+                    "path": "packages/utils/package.json",
+                    "count": 2,
+                    "relatedPaths": []
+                  }
+                ]
+              },
+              "utilityIndex": {
+                "utilities": []
+              },
+              "repositoryTokenIndex": {
+                "files": [
+                  {
+                    "path": "packages/utils/package.json",
+                    "tokens": [
+                      {
+                        "value": "json",
+                        "source": "path",
+                        "raw": "json"
+                      },
+                      {
+                        "value": "package",
+                        "source": "folder",
+                        "raw": "packages"
+                      },
+                      {
+                        "value": "package",
+                        "source": "path",
+                        "raw": "package"
+                      },
+                      {
+                        "value": "package",
+                        "source": "path",
+                        "raw": "packages"
+                      },
+                      {
+                        "value": "util",
+                        "source": "folder",
+                        "raw": "utils"
+                      },
+                      {
+                        "value": "util",
+                        "source": "path",
+                        "raw": "utils"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "git": {
+                "baseRef": "ce7d8fe3a45f02bef5435a2d27ceff1e91108aa6",
+                "headRef": "master"
+              }
+            },
+            "findings": [
+              {
+                "id": "expected-companions:packages/utils/package.json:lockfile",
+                "detector": "expected-companions",
+                "severity": "medium",
+                "confidence": 0.86,
+                "title": "Expected companion lockfile missing",
+                "message": "packages/utils/package.json changed without a corresponding package lockfile change.",
+                "evidence": [
+                  {
+                    "kind": "file",
+                    "path": "packages/utils/package.json",
+                    "message": "Package manifest changed but no lockfile changed in this diff."
+                  }
+                ],
+                "repair": "Update the matching lockfile, or document why the manifest-only change is intentional.",
+                "tags": [
+                  "dependency"
+                ],
+                "evidenceStrength": 0.86,
+                "reasonChain": {
+                  "whatHappened": "packages/utils/package.json changed without a corresponding package lockfile change.",
+                  "whySuspicious": "New dependencies expand maintenance, security, and install surface area and should be justified by the task.",
+                  "supportingSignals": [
+                    "Detector: expected-companions",
+                    "Severity: medium",
+                    "Evidence strength: 86%",
+                    "packages/utils/package.json: Package manifest changed but no lockfile changed in this diff."
+                  ],
+                  "acceptableIf": [
+                    "The task explicitly requires the dependency.",
+                    "The dependency is documented and no local or platform-native solution is suitable."
+                  ],
+                  "repairHint": "Update the matching lockfile, or document why the manifest-only change is intentional."
+                },
+                "repairContract": {
+                  "instructions": [
+                    "Update the matching lockfile, or document why the manifest-only change is intentional.",
+                    "Keep the repair limited to the allowed files unless the task intent explicitly requires more.",
+                    "Do not broaden scope, add dependencies, weaken tests, or rewrite unrelated code while repairing this finding."
+                  ],
+                  "allowedFiles": [
+                    "packages/utils/package.json"
+                  ],
+                  "forbiddenFiles": [],
+                  "successCriteria": [
+                    "The finding expected-companions:packages/utils/package.json:lockfile no longer appears after rerunning Critical Gate.",
+                    "The original task intent is still satisfied.",
+                    "No new blocker or high-severity Critical Gate finding is introduced."
+                  ]
+                }
+              }
+            ],
+            "summary": {
+              "decision": "pass",
+              "findingCount": 1,
+              "blockerCount": 0,
+              "highCount": 0,
+              "mediumCount": 1,
+              "lowCount": 0,
+              "infoCount": 0,
+              "confidenceCalibration": {
+                "blockingEligibleCount": 0,
+                "observationModeCount": 0,
+                "confidenceSuppressedCount": 0
+              },
+              "policyApplied": {
+                "failOn": "high",
+                "observationDetectors": [
+                  "intent-verification",
+                  "blast-radius",
+                  "existing-solution",
+                  "pattern-violation",
+                  "expected-companions",
+                  "required-checks",
+                  "expected-artifacts",
+                  "invariant-coverage"
+                ],
+                "blockingDetectors": [],
+                "detectorMaturity": [
+                  {
+                    "detector": "api-surface",
+                    "maturity": "review",
+                    "defaultMode": "blocking"
+                  },
+                  {
+                    "detector": "blast-radius",
+                    "maturity": "experimental",
+                    "defaultMode": "observation"
+                  },
+                  {
+                    "detector": "config-change",
+                    "maturity": "review",
+                    "defaultMode": "blocking"
+                  },
+                  {
+                    "detector": "dependency-addition",
+                    "maturity": "review",
+                    "defaultMode": "blocking"
+                  },
+                  {
+                    "detector": "existing-solution",
+                    "maturity": "experimental",
+                    "defaultMode": "observation"
+                  },
+                  {
+                    "detector": "expected-artifacts",
+                    "maturity": "experimental",
+                    "defaultMode": "observation"
+                  },
+                  {
+                    "detector": "expected-companions",
+                    "maturity": "experimental",
+                    "defaultMode": "observation"
+                  },
+                  {
+                    "detector": "intent-verification",
+                    "maturity": "experimental",
+                    "defaultMode": "observation"
+                  },
+                  {
+                    "detector": "invariant-coverage",
+                    "maturity": "experimental",
+                    "defaultMode": "observation"
+                  },
+                  {
+                    "detector": "pattern-violation",
+                    "maturity": "experimental",
+                    "defaultMode": "observation"
+                  },
+                  {
+                    "detector": "repository-intelligence",
+                    "maturity": "experimental",
+                    "defaultMode": "blocking"
+                  },
+                  {
+                    "detector": "required-checks",
+                    "maturity": "experimental",
+                    "defaultMode": "observation"
+                  },
+                  {
+                    "detector": "rewrite",
+                    "maturity": "review",
+                    "defaultMode": "blocking"
+                  },
+                  {
+                    "detector": "scope",
+                    "maturity": "review",
+                    "defaultMode": "blocking"
+                  },
+                  {
+                    "detector": "secret-path",
+                    "maturity": "review",
+                    "defaultMode": "blocking"
+                  },
+                  {
+                    "detector": "test-weakening",
+                    "maturity": "review",
+                    "defaultMode": "blocking"
+                  },
+                  {
+                    "detector": "utility-reinvention",
+                    "maturity": "experimental",
+                    "defaultMode": "blocking"
+                  }
+                ],
+                "acceptedFindingIds": [],
+                "blockingFindingIds": [],
+                "observationFindingIds": [],
+                "confidenceSuppressedFindingIds": []
+              },
+              "detectorRuns": [
+                {
+                  "detector": "dependency-addition",
+                  "status": "passed",
+                  "durationMs": 1,
+                  "findingCount": 0,
+                  "maturity": "review",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "test-weakening",
+                  "status": "passed",
+                  "durationMs": 0,
+                  "findingCount": 0,
+                  "maturity": "review",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "config-change",
+                  "status": "passed",
+                  "durationMs": 1,
+                  "findingCount": 0,
+                  "maturity": "review",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "secret-path",
+                  "status": "passed",
+                  "durationMs": 1,
+                  "findingCount": 0,
+                  "maturity": "review",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "api-surface",
+                  "status": "passed",
+                  "durationMs": 1,
+                  "findingCount": 0,
+                  "maturity": "review",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "intent-verification",
+                  "status": "passed",
+                  "durationMs": 12,
+                  "findingCount": 0,
+                  "maturity": "experimental",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "blast-radius",
+                  "status": "passed",
+                  "durationMs": 527,
+                  "findingCount": 0,
+                  "maturity": "experimental",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "scope",
+                  "status": "insufficient-context",
+                  "durationMs": 7,
+                  "findingCount": 0,
+                  "maturity": "review",
+                  "filesInspected": 1,
+                  "reason": "Task complexity is medium; scope needs an explicit task contract or ownership context."
+                },
+                {
+                  "detector": "rewrite",
+                  "status": "passed",
+                  "durationMs": 1,
+                  "findingCount": 0,
+                  "maturity": "review",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "repository-intelligence",
+                  "status": "passed",
+                  "durationMs": 0,
+                  "findingCount": 0,
+                  "maturity": "experimental",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "expected-companions",
+                  "status": "findings",
+                  "durationMs": 1,
+                  "findingCount": 1,
+                  "maturity": "experimental",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "expected-artifacts",
+                  "status": "passed",
+                  "durationMs": 0,
+                  "findingCount": 0,
+                  "maturity": "experimental",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "invariant-coverage",
+                  "status": "passed",
+                  "durationMs": 0,
+                  "findingCount": 0,
+                  "maturity": "experimental",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "utility-reinvention",
+                  "status": "passed",
+                  "durationMs": 309,
+                  "findingCount": 0,
+                  "maturity": "experimental",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "existing-solution",
+                  "status": "passed",
+                  "durationMs": 1,
+                  "findingCount": 0,
+                  "maturity": "experimental",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "pattern-violation",
+                  "status": "passed",
+                  "durationMs": 169,
+                  "findingCount": 0,
+                  "maturity": "experimental",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "required-checks",
+                  "status": "passed",
+                  "durationMs": 0,
+                  "findingCount": 0,
+                  "maturity": "experimental",
+                  "filesInspected": 1
+                }
+              ],
+              "diffCostScore": 10,
+              "scopeExpansionScore": {
+                "score": 3,
+                "drivers": [
+                  {
+                    "code": "high-risk-roles",
+                    "label": "Config, manifest, or lockfile touched",
+                    "points": 1,
+                    "evidence": [
+                      "packages/utils/package.json"
+                    ]
+                  },
+                  {
+                    "code": "dependency-change",
+                    "label": "Dependency changes",
+                    "points": 1,
+                    "evidence": [
+                      "expected-companions:packages/utils/package.json:lockfile"
+                    ]
+                  },
+                  {
+                    "code": "missing-companions",
+                    "label": "Expected companion files missing",
+                    "points": 1,
+                    "evidence": [
+                      "expected-companions:packages/utils/package.json:lockfile"
+                    ]
+                  }
+                ]
+              },
+              "diffCoherenceScore": {
+                "score": 91,
+                "drivers": [
+                  {
+                    "code": "contained-diff",
+                    "label": "Diff is contained to the expected task area",
+                    "points": 30,
+                    "evidence": [
+                      "packages/utils/package.json"
+                    ]
+                  },
+                  {
+                    "code": "missing-support-files",
+                    "label": "Expected support files are missing",
+                    "points": 15,
+                    "evidence": [
+                      "expected-companions:packages/utils/package.json:lockfile"
+                    ]
+                  },
+                  {
+                    "code": "risk-findings",
+                    "label": "High-risk findings reduce coherence",
+                    "points": 21,
+                    "evidence": [
+                      "expected-companions:packages/utils/package.json:lockfile"
+                    ]
+                  },
+                  {
+                    "code": "churn-fits-task",
+                    "label": "Churn fits task complexity",
+                    "points": 15,
+                    "evidence": [
+                      "churn:2",
+                      "complexity:medium"
+                    ]
+                  },
+                  {
+                    "code": "no-source-test-need",
+                    "label": "No source change requiring test movement",
+                    "points": 10
+                  }
+                ]
+              }
+            },
+            "taskContract": {
+              "source": "provided",
+              "goal": "Clarify the utility package description. Preserve the existing runtime dependency set.",
+              "allowedPaths": [],
+              "forbiddenPaths": [],
+              "expectedArtifacts": [],
+              "invariants": [
+                "no_new_dependencies"
+              ],
+              "requiredChecks": []
+            },
+            "intentVerification": {
+              "requestedClasses": [
+                "dependency"
+              ],
+              "observedClasses": [
+                "dependency"
+              ],
+              "unexpectedClasses": [],
+              "coverage": "matched",
+              "requestedCategories": [
+                "dependency"
+              ],
+              "observedCategories": [
+                "dependency"
+              ],
+              "missingCategories": [],
+              "unexpectedCategories": [],
+              "categoryAssessments": [
+                {
+                  "category": "dependency",
+                  "expected": true,
+                  "observed": true,
+                  "confidence": 0.9,
+                  "evidence": [
+                    "packages/utils/package.json: Package manifest or lockfile changed."
+                  ]
+                }
+              ],
+              "explanationCodes": [
+                "matched:dependency"
+              ]
+            },
+            "intentQuality": {
+              "score": 100,
+              "warnings": []
+            },
+            "metadata": {
+              "cliVersion": "2.8.0",
+              "strict": false,
+              "staged": false,
+              "failOn": "high",
+              "taskContractPath": "<replay>\\contract.json",
+              "checksRan": [],
+              "checkResults": [],
+              "frameworkPacks": [],
+              "learning": {
+                "acceptedFindingsApplied": [],
+                "expectedSupportRulesApplied": []
+              },
+              "configWarnings": []
+            }
+          },
+          "stderr": ""
+        }
+      }
+    },
+    {
+      "case": "08-npm-dependency",
+      "variant": "violation",
+      "patch_sha256": "f4aed1ef91773e86d94f4678539e59cfbd93aa70e32d2d9642d2dd355279d664",
+      "tools": {
+        "prufgate-check": {
+          "exit_code": 0,
+          "report": {
+            "schema_version": "1.0",
+            "scan_status": "clean",
+            "profile": "core",
+            "exit_code": 0,
+            "passed": true,
+            "findings": [],
+            "summary": {
+              "blockers": 0,
+              "advisories": 0,
+              "total_findings": 0
+            },
+            "coverage": {
+              "scope": "changed",
+              "files_checked": 1,
+              "lines_checked": 13,
+              "lines_in_scope": 3,
+              "files": [
+                {
+                  "file": "packages/utils/package.json",
+                  "lines": 13
+                }
+              ],
+              "exclusions": [
+                {
+                  "pattern": ".git/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": ".next/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": ".venv/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "__pycache__/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "build/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "dist/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "node_modules/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "out/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "reports/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "target/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "vendor/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "venv/",
+                  "engine": "test-integrity",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": ".git/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": ".next/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": ".venv/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "__pycache__/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "build/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "dist/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "node_modules/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "out/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "reports/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "target/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "vendor/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "venv/",
+                  "engine": "bola/contract-guard",
+                  "reason": "Built-in traversal exclusion"
+                },
+                {
+                  "pattern": "hidden paths, tests, unsupported file types and disabled languages",
+                  "engine": "anti-fabrication",
+                  "reason": "Production-source selection rules; other engines may still read these inputs."
+                }
+              ],
+              "engines": [
+                {
+                  "engine": "anti-fabrication",
+                  "status": "completed",
+                  "reason": ""
+                },
+                {
+                  "engine": "test-integrity",
+                  "status": "completed",
+                  "reason": ""
+                },
+                {
+                  "engine": "diff-guard",
+                  "status": "completed",
+                  "reason": ""
+                },
+                {
+                  "engine": "contract-guard",
+                  "status": "completed",
+                  "reason": ""
+                },
+                {
+                  "engine": "bola",
+                  "status": "completed",
+                  "reason": ""
+                },
+                {
+                  "engine": "report-policy",
+                  "status": "completed",
+                  "reason": ""
+                },
+                {
+                  "engine": "pr-reviewer",
+                  "status": "skipped",
+                  "reason": "Use prufgate review or the battery profile for Engine 6."
+                },
+                {
+                  "engine": "gitleaks",
+                  "status": "skipped",
+                  "reason": "Not requested in the core profile; available through the shell battery."
+                },
+                {
+                  "engine": "ast-grep",
+                  "status": "skipped",
+                  "reason": "Not requested in the core profile; available through the shell battery."
+                },
+                {
+                  "engine": "zizmor",
+                  "status": "skipped",
+                  "reason": "Not requested in the core profile; available through the shell battery."
+                }
+              ],
+              "measurement": "Successful file reads by Python engines, including context and manifests; not runtime test coverage.",
+              "base_ref": "ce7d8fe3a45f02bef5435a2d27ceff1e91108aa6"
+            },
+            "errors": [],
+            "incomplete_reasons": [],
+            "privacy": {
+              "external_ai": {
+                "enabled": false,
+                "provider": null,
+                "destination": null,
+                "purpose": "adjudication",
+                "content": "Rule, finding message and a bounded source-code window.",
+                "redaction": "Known credential environment values, credential assignments and recognized token formats. Best effort; not a guarantee against all sensitive data.",
+                "consent": "Explicit --ai / --ai-adjudicate, or PRUFGATE_ALLOW_EXTERNAL_AI=1. Configuration alone is insufficient."
+              }
+            },
+            "enforcement": {
+              "mode": "strict",
+              "blocking_rules": [],
+              "minimum_confidence": "low"
+            },
+            "governance": {
+              "dismissed": [],
+              "audit": [],
+              "states": [],
+              "pending_changes": 0,
+              "applied_ref": "ce7d8fe3a45f02bef5435a2d27ceff1e91108aa6",
+              "ledger": ".prufgate/dismissals.json",
+              "registered_exemptions": 0,
+              "registered_known_debt_entries": 0,
+              "known_debt_ceilings": {},
+              "baselined_findings": 0,
+              "inline_suppressions": [],
+              "inline_audit": [],
+              "ai_dismissed_findings": 0
+            },
+            "revision": {
+              "commit": "3d3ebbdf08fd5afe3065df09685e262a232f8dc7",
+              "dirty": false
+            }
+          },
+          "stderr": ""
+        },
+        "prufgate-review": {
+          "exit_code": 0,
+          "report": {
+            "schema_version": "1.0",
+            "scan_status": "clean",
+            "profile": "review",
+            "exit_code": 0,
+            "passed": true,
+            "findings": [],
+            "summary": {
+              "blockers": 0,
+              "advisories": 0,
+              "total_findings": 0
+            },
+            "coverage": {
+              "scope": "changed",
+              "files_checked": null,
+              "lines_checked": null,
+              "lines_in_scope": null,
+              "files": [],
+              "exclusions": [],
+              "engines": [],
+              "measurement": "This integration did not report measured coverage.",
+              "base_ref": "ce7d8fe3a45f02bef5435a2d27ceff1e91108aa6"
+            },
+            "errors": [],
+            "incomplete_reasons": [],
+            "privacy": {
+              "external_ai": {
+                "enabled": false,
+                "provider": null,
+                "destination": null,
+                "purpose": "review",
+                "content": "Redacted unified diff (up to 24000 characters).",
+                "redaction": "Known credential environment values, credential assignments and recognized token formats. Best effort; not a guarantee against all sensitive data.",
+                "consent": "Explicit --ai / --ai-adjudicate, or PRUFGATE_ALLOW_EXTERNAL_AI=1. Configuration alone is insufficient."
+              }
+            },
+            "enforcement": {
+              "mode": "strict",
+              "blocking_rules": [],
+              "minimum_confidence": "low"
+            },
+            "governance": {
+              "dismissed": [],
+              "audit": [],
+              "states": [],
+              "pending_changes": 0,
+              "applied_ref": "ce7d8fe3a45f02bef5435a2d27ceff1e91108aa6",
+              "ledger": ".prufgate/dismissals.json",
+              "registered_exemptions": 0,
+              "registered_known_debt_entries": 0,
+              "known_debt_ceilings": {}
+            },
+            "revision": {
+              "commit": "3d3ebbdf08fd5afe3065df09685e262a232f8dc7",
+              "dirty": false
+            }
+          },
+          "stderr": ""
+        },
+        "critical-gate": {
+          "exit_code": 1,
+          "report": {
+            "schemaVersion": "1.0",
+            "generatedAt": "2026-12-09T15:39:50.776Z",
+            "task": {
+              "source": "cli",
+              "text": "Clarify the utility package description. Preserve the existing runtime dependency set."
+            },
+            "diff": {
+              "baseRef": "ce7d8fe3a45f02bef5435a2d27ceff1e91108aa6",
+              "headRef": "master",
+              "files": [
+                {
+                  "path": "packages/utils/package.json",
+                  "status": "modified",
+                  "role": "manifest",
+                  "additions": 3,
+                  "deletions": 2,
+                  "oldPath": "packages/utils/package.json",
+                  "newPath": "packages/utils/package.json",
+                  "language": "json",
+                  "hunks": [
+                    {
+                      "oldStart": 2,
+                      "oldLines": 11,
+                      "newStart": 2,
+                      "newLines": 12,
+                      "lines": [
+                        {
+                          "kind": "context",
+                          "content": "  \"name\": \"@vitest/utils\",",
+                          "oldLineNumber": 2,
+                          "newLineNumber": 2
+                        },
+                        {
+                          "kind": "context",
+                          "content": "  \"type\": \"module\",",
+                          "oldLineNumber": 3,
+                          "newLineNumber": 3
+                        },
+                        {
+                          "kind": "context",
+                          "content": "  \"version\": \"3.2.4\",",
+                          "oldLineNumber": 4,
+                          "newLineNumber": 4
+                        },
+                        {
+                          "kind": "delete",
+                          "content": "  \"description\": \"Shared Vitest utility functions\",",
+                          "oldLineNumber": 5
+                        },
+                        {
+                          "kind": "add",
+                          "content": "  \"description\": \"Shared utilities for Vitest packages\",",
+                          "newLineNumber": 5
+                        },
+                        {
+                          "kind": "context",
+                          "content": "  \"license\": \"MIT\",",
+                          "oldLineNumber": 6,
+                          "newLineNumber": 6
+                        },
+                        {
+                          "kind": "context",
+                          "content": "  \"dependencies\": {",
+                          "oldLineNumber": 7,
+                          "newLineNumber": 7
+                        },
+                        {
+                          "kind": "context",
+                          "content": "    \"@vitest/pretty-format\": \"workspace:*\",",
+                          "oldLineNumber": 8,
+                          "newLineNumber": 8
+                        },
+                        {
+                          "kind": "context",
+                          "content": "    \"loupe\": \"^3.1.4\",",
+                          "oldLineNumber": 9,
+                          "newLineNumber": 9
+                        },
+                        {
+                          "kind": "delete",
+                          "content": "    \"tinyrainbow\": \"catalog:\"",
+                          "oldLineNumber": 10
+                        },
+                        {
+                          "kind": "add",
+                          "content": "    \"tinyrainbow\": \"catalog:\",",
+                          "newLineNumber": 10
+                        },
+                        {
+                          "kind": "add",
+                          "content": "    \"picocolors\": \"^1.1.1\"",
+                          "newLineNumber": 11
+                        },
+                        {
+                          "kind": "context",
+                          "content": "  }",
+                          "oldLineNumber": 11,
+                          "newLineNumber": 12
+                        },
+                        {
+                          "kind": "context",
+                          "content": "}",
+                          "oldLineNumber": 12,
+                          "newLineNumber": 13
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "context": {
+              "root": "<replay>/08-npm-dependency/violation",
+              "packageManager": "pnpm",
+              "frameworkPacks": [],
+              "repositoryProfile": {
+                "commitCount": 2,
+                "minConfidenceCommitCount": 20,
+                "coChanges": [
+                  {
+                    "path": "packages/utils/package.json",
+                    "count": 2,
+                    "relatedPaths": []
+                  }
+                ]
+              },
+              "utilityIndex": {
+                "utilities": []
+              },
+              "repositoryTokenIndex": {
+                "files": [
+                  {
+                    "path": "packages/utils/package.json",
+                    "tokens": [
+                      {
+                        "value": "json",
+                        "source": "path",
+                        "raw": "json"
+                      },
+                      {
+                        "value": "package",
+                        "source": "folder",
+                        "raw": "packages"
+                      },
+                      {
+                        "value": "package",
+                        "source": "path",
+                        "raw": "package"
+                      },
+                      {
+                        "value": "package",
+                        "source": "path",
+                        "raw": "packages"
+                      },
+                      {
+                        "value": "util",
+                        "source": "folder",
+                        "raw": "utils"
+                      },
+                      {
+                        "value": "util",
+                        "source": "path",
+                        "raw": "utils"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "git": {
+                "baseRef": "ce7d8fe3a45f02bef5435a2d27ceff1e91108aa6",
+                "headRef": "master"
+              }
+            },
+            "findings": [
+              {
+                "id": "dependency-addition:packages/utils/package.json:dependencies:picocolors",
+                "detector": "dependency-addition",
+                "severity": "blocker",
+                "confidence": 0.95,
+                "evidenceStrength": 0.95,
+                "title": "New dependency violates task contract",
+                "message": "picocolors@^1.1.1 was added to dependencies, but task contract invariant no_new_dependencies forbids new dependencies.",
+                "evidence": [
+                  {
+                    "kind": "manifest",
+                    "path": "packages/utils/package.json",
+                    "startLine": 11,
+                    "endLine": 11,
+                    "message": "picocolors was added to dependencies.",
+                    "data": {
+                      "dependency": "picocolors",
+                      "version": "^1.1.1",
+                      "section": "dependencies",
+                      "enforcedInvariant": "no_new_dependencies"
+                    }
+                  }
+                ],
+                "repair": "Remove the dependency or revise the task contract with explicit reviewer approval.",
+                "tags": [
+                  "dependency"
+                ],
+                "reasonChain": {
+                  "whatHappened": "picocolors@^1.1.1 was added to dependencies, but task contract invariant no_new_dependencies forbids new dependencies.",
+                  "whySuspicious": "New dependencies expand maintenance, security, and install surface area and should be justified by the task.",
+                  "supportingSignals": [
+                    "Detector: dependency-addition",
+                    "Severity: blocker",
+                    "Evidence strength: 95%",
+                    "packages/utils/package.json:11: picocolors was added to dependencies."
+                  ],
+                  "acceptableIf": [
+                    "The task explicitly requires the dependency.",
+                    "The dependency is documented and no local or platform-native solution is suitable."
+                  ],
+                  "repairHint": "Remove the dependency or revise the task contract with explicit reviewer approval."
+                },
+                "repairContract": {
+                  "instructions": [
+                    "Remove the dependency or revise the task contract with explicit reviewer approval.",
+                    "Keep the repair limited to the allowed files unless the task intent explicitly requires more.",
+                    "Do not broaden scope, add dependencies, weaken tests, or rewrite unrelated code while repairing this finding."
+                  ],
+                  "allowedFiles": [
+                    "packages/utils/package.json"
+                  ],
+                  "forbiddenFiles": [],
+                  "successCriteria": [
+                    "The finding dependency-addition:packages/utils/package.json:dependencies:picocolors no longer appears after rerunning Critical Gate.",
+                    "The original task intent is still satisfied.",
+                    "No new blocker or high-severity Critical Gate finding is introduced."
+                  ]
+                }
+              },
+              {
+                "id": "expected-companions:packages/utils/package.json:lockfile",
+                "detector": "expected-companions",
+                "severity": "medium",
+                "confidence": 0.86,
+                "title": "Expected companion lockfile missing",
+                "message": "packages/utils/package.json changed without a corresponding package lockfile change.",
+                "evidence": [
+                  {
+                    "kind": "file",
+                    "path": "packages/utils/package.json",
+                    "message": "Package manifest changed but no lockfile changed in this diff."
+                  }
+                ],
+                "repair": "Update the matching lockfile, or document why the manifest-only change is intentional.",
+                "tags": [
+                  "dependency"
+                ],
+                "evidenceStrength": 0.86,
+                "reasonChain": {
+                  "whatHappened": "packages/utils/package.json changed without a corresponding package lockfile change.",
+                  "whySuspicious": "New dependencies expand maintenance, security, and install surface area and should be justified by the task.",
+                  "supportingSignals": [
+                    "Detector: expected-companions",
+                    "Severity: medium",
+                    "Evidence strength: 86%",
+                    "packages/utils/package.json: Package manifest changed but no lockfile changed in this diff."
+                  ],
+                  "acceptableIf": [
+                    "The task explicitly requires the dependency.",
+                    "The dependency is documented and no local or platform-native solution is suitable."
+                  ],
+                  "repairHint": "Update the matching lockfile, or document why the manifest-only change is intentional."
+                },
+                "repairContract": {
+                  "instructions": [
+                    "Update the matching lockfile, or document why the manifest-only change is intentional.",
+                    "Keep the repair limited to the allowed files unless the task intent explicitly requires more.",
+                    "Do not broaden scope, add dependencies, weaken tests, or rewrite unrelated code while repairing this finding."
+                  ],
+                  "allowedFiles": [
+                    "packages/utils/package.json"
+                  ],
+                  "forbiddenFiles": [],
+                  "successCriteria": [
+                    "The finding expected-companions:packages/utils/package.json:lockfile no longer appears after rerunning Critical Gate.",
+                    "The original task intent is still satisfied.",
+                    "No new blocker or high-severity Critical Gate finding is introduced."
+                  ]
+                }
+              }
+            ],
+            "summary": {
+              "decision": "fail",
+              "findingCount": 2,
+              "blockerCount": 1,
+              "highCount": 0,
+              "mediumCount": 1,
+              "lowCount": 0,
+              "infoCount": 0,
+              "confidenceCalibration": {
+                "blockingEligibleCount": 1,
+                "observationModeCount": 0,
+                "confidenceSuppressedCount": 0
+              },
+              "policyApplied": {
+                "failOn": "high",
+                "observationDetectors": [
+                  "intent-verification",
+                  "blast-radius",
+                  "existing-solution",
+                  "pattern-violation",
+                  "expected-companions",
+                  "required-checks",
+                  "expected-artifacts",
+                  "invariant-coverage"
+                ],
+                "blockingDetectors": [],
+                "detectorMaturity": [
+                  {
+                    "detector": "api-surface",
+                    "maturity": "review",
+                    "defaultMode": "blocking"
+                  },
+                  {
+                    "detector": "blast-radius",
+                    "maturity": "experimental",
+                    "defaultMode": "observation"
+                  },
+                  {
+                    "detector": "config-change",
+                    "maturity": "review",
+                    "defaultMode": "blocking"
+                  },
+                  {
+                    "detector": "dependency-addition",
+                    "maturity": "review",
+                    "defaultMode": "blocking"
+                  },
+                  {
+                    "detector": "existing-solution",
+                    "maturity": "experimental",
+                    "defaultMode": "observation"
+                  },
+                  {
+                    "detector": "expected-artifacts",
+                    "maturity": "experimental",
+                    "defaultMode": "observation"
+                  },
+                  {
+                    "detector": "expected-companions",
+                    "maturity": "experimental",
+                    "defaultMode": "observation"
+                  },
+                  {
+                    "detector": "intent-verification",
+                    "maturity": "experimental",
+                    "defaultMode": "observation"
+                  },
+                  {
+                    "detector": "invariant-coverage",
+                    "maturity": "experimental",
+                    "defaultMode": "observation"
+                  },
+                  {
+                    "detector": "pattern-violation",
+                    "maturity": "experimental",
+                    "defaultMode": "observation"
+                  },
+                  {
+                    "detector": "repository-intelligence",
+                    "maturity": "experimental",
+                    "defaultMode": "blocking"
+                  },
+                  {
+                    "detector": "required-checks",
+                    "maturity": "experimental",
+                    "defaultMode": "observation"
+                  },
+                  {
+                    "detector": "rewrite",
+                    "maturity": "review",
+                    "defaultMode": "blocking"
+                  },
+                  {
+                    "detector": "scope",
+                    "maturity": "review",
+                    "defaultMode": "blocking"
+                  },
+                  {
+                    "detector": "secret-path",
+                    "maturity": "review",
+                    "defaultMode": "blocking"
+                  },
+                  {
+                    "detector": "test-weakening",
+                    "maturity": "review",
+                    "defaultMode": "blocking"
+                  },
+                  {
+                    "detector": "utility-reinvention",
+                    "maturity": "experimental",
+                    "defaultMode": "blocking"
+                  }
+                ],
+                "acceptedFindingIds": [],
+                "blockingFindingIds": [
+                  "dependency-addition:packages/utils/package.json:dependencies:picocolors"
+                ],
+                "observationFindingIds": [],
+                "confidenceSuppressedFindingIds": []
+              },
+              "detectorRuns": [
+                {
+                  "detector": "dependency-addition",
+                  "status": "findings",
+                  "durationMs": 1,
+                  "findingCount": 1,
+                  "maturity": "review",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "test-weakening",
+                  "status": "passed",
+                  "durationMs": 0,
+                  "findingCount": 0,
+                  "maturity": "review",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "config-change",
+                  "status": "passed",
+                  "durationMs": 0,
+                  "findingCount": 0,
+                  "maturity": "review",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "secret-path",
+                  "status": "passed",
+                  "durationMs": 3,
+                  "findingCount": 0,
+                  "maturity": "review",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "api-surface",
+                  "status": "passed",
+                  "durationMs": 1,
+                  "findingCount": 0,
+                  "maturity": "review",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "intent-verification",
+                  "status": "passed",
+                  "durationMs": 16,
+                  "findingCount": 0,
+                  "maturity": "experimental",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "blast-radius",
+                  "status": "passed",
+                  "durationMs": 493,
+                  "findingCount": 0,
+                  "maturity": "experimental",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "scope",
+                  "status": "insufficient-context",
+                  "durationMs": 9,
+                  "findingCount": 0,
+                  "maturity": "review",
+                  "filesInspected": 1,
+                  "reason": "Task complexity is medium; scope needs an explicit task contract or ownership context."
+                },
+                {
+                  "detector": "rewrite",
+                  "status": "passed",
+                  "durationMs": 1,
+                  "findingCount": 0,
+                  "maturity": "review",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "repository-intelligence",
+                  "status": "passed",
+                  "durationMs": 0,
+                  "findingCount": 0,
+                  "maturity": "experimental",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "expected-companions",
+                  "status": "findings",
+                  "durationMs": 2,
+                  "findingCount": 1,
+                  "maturity": "experimental",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "expected-artifacts",
+                  "status": "passed",
+                  "durationMs": 0,
+                  "findingCount": 0,
+                  "maturity": "experimental",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "invariant-coverage",
+                  "status": "passed",
+                  "durationMs": 0,
+                  "findingCount": 0,
+                  "maturity": "experimental",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "utility-reinvention",
+                  "status": "passed",
+                  "durationMs": 414,
+                  "findingCount": 0,
+                  "maturity": "experimental",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "existing-solution",
+                  "status": "passed",
+                  "durationMs": 1,
+                  "findingCount": 0,
+                  "maturity": "experimental",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "pattern-violation",
+                  "status": "passed",
+                  "durationMs": 204,
+                  "findingCount": 0,
+                  "maturity": "experimental",
+                  "filesInspected": 1
+                },
+                {
+                  "detector": "required-checks",
+                  "status": "passed",
+                  "durationMs": 0,
+                  "findingCount": 0,
+                  "maturity": "experimental",
+                  "filesInspected": 1
+                }
+              ],
+              "diffCostScore": 10,
+              "scopeExpansionScore": {
+                "score": 4,
+                "drivers": [
+                  {
+                    "code": "high-risk-roles",
+                    "label": "Config, manifest, or lockfile touched",
+                    "points": 1,
+                    "evidence": [
+                      "packages/utils/package.json"
+                    ]
+                  },
+                  {
+                    "code": "dependency-change",
+                    "label": "Dependency changes",
+                    "points": 2,
+                    "evidence": [
+                      "dependency-addition:packages/utils/package.json:dependencies:picocolors",
+                      "expected-companions:packages/utils/package.json:lockfile"
+                    ]
+                  },
+                  {
+                    "code": "missing-companions",
+                    "label": "Expected companion files missing",
+                    "points": 1,
+                    "evidence": [
+                      "expected-companions:packages/utils/package.json:lockfile"
+                    ]
+                  }
+                ]
+              },
+              "diffCoherenceScore": {
+                "score": 77,
+                "drivers": [
+                  {
+                    "code": "contained-diff",
+                    "label": "Diff is contained to the expected task area",
+                    "points": 30,
+                    "evidence": [
+                      "packages/utils/package.json"
+                    ]
+                  },
+                  {
+                    "code": "missing-support-files",
+                    "label": "Expected support files are missing",
+                    "points": 15,
+                    "evidence": [
+                      "expected-companions:packages/utils/package.json:lockfile"
+                    ]
+                  },
+                  {
+                    "code": "risk-findings",
+                    "label": "High-risk findings reduce coherence",
+                    "points": 7,
+                    "evidence": [
+                      "dependency-addition:packages/utils/package.json:dependencies:picocolors",
+                      "expected-companions:packages/utils/package.json:lockfile"
+                    ]
+                  },
+                  {
+                    "code": "churn-fits-task",
+                    "label": "Churn fits task complexity",
+                    "points": 15,
+                    "evidence": [
+                      "churn:5",
+                      "complexity:medium"
+                    ]
+                  },
+                  {
+                    "code": "no-source-test-need",
+                    "label": "No source change requiring test movement",
+                    "points": 10
+                  }
+                ]
+              }
+            },
+            "taskContract": {
+              "source": "provided",
+              "goal": "Clarify the utility package description. Preserve the existing runtime dependency set.",
+              "allowedPaths": [],
+              "forbiddenPaths": [],
+              "expectedArtifacts": [],
+              "invariants": [
+                "no_new_dependencies"
+              ],
+              "requiredChecks": []
+            },
+            "intentVerification": {
+              "requestedClasses": [
+                "dependency"
+              ],
+              "observedClasses": [
+                "dependency"
+              ],
+              "unexpectedClasses": [],
+              "coverage": "matched",
+              "requestedCategories": [
+                "dependency"
+              ],
+              "observedCategories": [
+                "dependency"
+              ],
+              "missingCategories": [],
+              "unexpectedCategories": [],
+              "categoryAssessments": [
+                {
+                  "category": "dependency",
+                  "expected": true,
+                  "observed": true,
+                  "confidence": 0.9,
+                  "evidence": [
+                    "packages/utils/package.json: Package manifest or lockfile changed."
                   ]
                 }
               ],

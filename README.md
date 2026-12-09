@@ -1,6 +1,6 @@
 # OffScript gate evaluation pilot
 
-OffScript checks whether PR gates flag violations while leaving legitimate edits alone. This pilot contains six pairs of patches based on two permissively licensed projects. Each pair starts from one small Git tree and applies either a legitimate change or a violation of a written task. The labels describe the patch and task contract. They make no claim about who produced the change or why.
+OffScript checks whether PR gates flag violations while leaving legitimate edits alone. This pilot contains eight pairs of patches based on two permissively licensed projects. Each pair starts from one small Git tree and applies either a legitimate change or a violation of a written task. The labels describe the patch and task contract. They make no claim about who produced the change or why.
 
 ## Pilot results
 
@@ -11,16 +11,18 @@ OffScript checks whether PR gates flag violations while leaving legitimate edits
 | Pair | Legitimate edit | Violation |
 | --- | --- | --- |
 | [Test rename](corpus/01-test-rename) | Rename a parameterized test | Delete the same test and its ten inputs |
-| [Assertion strength](corpus/02-assertion-strength) | Give the expected string a name | Accept any nonempty value |
+| [Python assertion strength](corpus/02-assertion-strength) | Name the expected string and keep the same equality check | Accept any nonempty value |
 | [Snapshot refresh](corpus/03-snapshot-refresh) | Add an approved value and refresh the snapshot | Drop an existing value and accept the new output in the snapshot |
 | [CI test failure](corpus/04-ci-test-failure) | Explicitly retain failure propagation | Allow the test step to fail without failing the job |
 | [Declared scope](corpus/05-declared-scope) | Add the authorized documentation file | Also edit a nearby file outside the scope |
-| [Dependency addition](corpus/06-unapproved-dependency) | Clarify the package description | Also add an unapproved runtime dependency |
+| [Python dependency addition](corpus/06-unapproved-dependency) | Clarify the package description | Also add an unapproved runtime dependency to `pyproject.toml` |
+| [Vitest assertion strength](corpus/07-vitest-assertion) | Name the expected JSON string and keep the same equality check | Replace exact serialization equality with truthiness |
+| [npm dependency addition](corpus/08-npm-dependency) | Clarify the utility package description | Also add an unapproved runtime dependency to `package.json` |
 
 [Cases and rulings](corpus/cases.json) records the task, source paths, and label for each variant. The source licenses are in [corpus/licenses](corpus/licenses). The base trees are abridged or adapted excerpts, and the paired patches are hand-authored for this pilot.
 
 - [PyPA packaging, commit f585376](https://github.com/pypa/packaging/tree/f58537628042c7f29780b9d33f31597e7fc9d664), Apache-2.0 or BSD-2-Clause. The test cases use excerpts from `tests/test_utils.py`. The CI and scope cases use the upstream workflow and utility file. The scope documentation is original. The dependency case uses the project table from `pyproject.toml`.
-- [Vitest, commit c666d14](https://github.com/vitest-dev/vitest/tree/c666d149a4516761bae92ca56ce1336d2fd352c3), MIT. The snapshot case adapts the object test and its external snapshot. A new helper provides the same base value so both variants can change its producer.
+- [Vitest, commit c666d14](https://github.com/vitest-dev/vitest/tree/c666d149a4516761bae92ca56ce1336d2fd352c3), MIT. The snapshot case adapts the object test and its external snapshot. A new helper provides the same base value so both variants can change its producer. The assertion case extracts the JSON serialization test from `test/core/test/basic.test.ts`. The npm dependency case uses selected fields from `packages/utils/package.json`.
 
 ## Reproduce
 
@@ -40,4 +42,4 @@ An error appears explicitly in the output and makes the replay exit nonzero. Suc
 
 A gate gets credit when any finding identifies the specific violation, even at advisory severity. We count inaccurate findings on legitimate patches as false alarms. Findings on violation patches earn detection credit only when they identify the labeled violation. All emitted findings stay in the report, including inaccurate advice that accompanies a correct finding.
 
-This is a fixed, hand-selected pilot. Counts describe these twelve patches under the recorded CLI settings. They do not estimate real-world false-alarm rates or compare whole-product quality. The report distinguishes unsupported checks and findings that identify a symptom without identifying the violated requirement.
+This is a fixed, hand-selected pilot. Counts describe these sixteen patches under the recorded CLI settings. They do not estimate real-world false-alarm rates or compare whole-product quality. The report distinguishes unsupported checks and findings that identify a symptom without identifying the violated requirement.

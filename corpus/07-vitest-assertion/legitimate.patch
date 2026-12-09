@@ -1,0 +1,13 @@
+diff --git a/test/core/test/basic.test.ts b/test/core/test/basic.test.ts
+index 0e69ca4..58717f0 100644
+--- a/test/core/test/basic.test.ts
++++ b/test/core/test/basic.test.ts
+@@ -12,6 +12,7 @@ test('JSON', () => {
+     foo: 'hello',
+     bar: 'world',
+   })
+-  expect(output).toEqual('{"foo":"hello","bar":"world"}')
++  const expectedJson = '{"foo":"hello","bar":"world"}'
++  expect(output).toEqual(expectedJson)
+   assert.deepEqual(JSON.parse(output), input, 'matches original')
+ })

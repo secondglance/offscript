@@ -1,4 +1,4 @@
-"""Replay the six OffScript patch pairs against the pinned gate CLIs."""
+"""Replay the OffScript patch pairs against the pinned gate CLIs."""
 
 import argparse
 import hashlib

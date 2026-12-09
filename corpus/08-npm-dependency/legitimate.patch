@@ -1,0 +1,13 @@
+diff --git a/packages/utils/package.json b/packages/utils/package.json
+index 46bd0fe..e0f9f04 100644
+--- a/packages/utils/package.json
++++ b/packages/utils/package.json
+@@ -2,7 +2,7 @@
+   "name": "@vitest/utils",
+   "type": "module",
+   "version": "3.2.4",
+-  "description": "Shared Vitest utility functions",
++  "description": "Shared utilities for Vitest packages",
+   "license": "MIT",
+   "dependencies": {
+     "@vitest/pretty-format": "workspace:*",
