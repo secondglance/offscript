@@ -35,7 +35,7 @@ python replay.py --output .scratch/replay.json
 python verify.py .scratch/replay.json
 ```
 
-The runner verifies both gate versions, creates a history with a base commit and a patch commit for each variant, and invokes the local gate CLIs with an explicit base. It passes the written contracts to Critical Gate. PrufGate runs its changed-file check and its separate deterministic reviewer. Both gates run with a reduced environment. No model calls, fixture test commands, or CI jobs are needed for replay.
+The runner verifies both gate versions, creates a history with a base commit and a patch commit for each variant, and invokes the local gate CLIs with an explicit base. It passes the written contracts to Critical Gate. PrufGate runs its changed-file check and its separate deterministic reviewer. Both gates run with a reduced environment. PrufGate was run with its AI adjudication disabled (PRUFGATE_NO_AI_ADJUDICATE=1), so only its deterministic checks were scored. No model calls, fixture test commands, or CI jobs are needed for replay.
 
 An error appears explicitly in the output and makes the replay exit nonzero. Successful replay means all gate commands returned valid reports. A valid report can contain blockers.
 
