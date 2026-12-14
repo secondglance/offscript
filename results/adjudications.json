@@ -1,5 +1,5 @@
 {
-  "corpus_version": "v0.2.0",
+  "corpus_version": "v0.2.1",
   "findings": {
     "04-ci-test-failure/legitimate/critical-gate/intent-verification:missing-test-coverage": "false_alarm",
     "04-ci-test-failure/legitimate/critical-gate/intent-verification:unexpected-ci": "false_alarm",

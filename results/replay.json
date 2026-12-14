@@ -328,7 +328,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-14T16:09:14.800Z",
+            "generatedAt": "2026-12-14T16:30:47.645Z",
             "task": {
               "source": "cli",
               "text": "Rename the parameterized canonicalize_name test to describe normalization. Keep all test cases and assertions."
@@ -573,7 +573,7 @@
                 {
                   "detector": "test-weakening",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -597,7 +597,7 @@
                 {
                   "detector": "api-surface",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -605,7 +605,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "passed",
-                  "durationMs": 6,
+                  "durationMs": 4,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -613,7 +613,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 190,
+                  "durationMs": 119,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -621,7 +621,7 @@
                 {
                   "detector": "scope",
                   "status": "insufficient-context",
-                  "durationMs": 4,
+                  "durationMs": 3,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1,
@@ -662,7 +662,7 @@
                 {
                   "detector": "invariant-coverage",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -670,7 +670,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 113,
+                  "durationMs": 74,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -686,7 +686,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 60,
+                  "durationMs": 35,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -694,7 +694,7 @@
                 {
                   "detector": "required-checks",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -1128,7 +1128,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-14T16:09:22.429Z",
+            "generatedAt": "2026-12-14T16:30:52.610Z",
             "task": {
               "source": "cli",
               "text": "Rename the parameterized canonicalize_name test to describe normalization. Keep all test cases and assertions."
@@ -1458,7 +1458,7 @@
                 {
                   "detector": "test-weakening",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -1482,7 +1482,7 @@
                 {
                   "detector": "api-surface",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -1490,7 +1490,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "passed",
-                  "durationMs": 7,
+                  "durationMs": 3,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -1498,7 +1498,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 262,
+                  "durationMs": 118,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -1506,7 +1506,7 @@
                 {
                   "detector": "scope",
                   "status": "insufficient-context",
-                  "durationMs": 4,
+                  "durationMs": 3,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1,
@@ -1515,7 +1515,7 @@
                 {
                   "detector": "rewrite",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -1555,7 +1555,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 120,
+                  "durationMs": 74,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -1571,7 +1571,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 58,
+                  "durationMs": 38,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -2013,7 +2013,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-14T16:09:29.519Z",
+            "generatedAt": "2026-12-14T16:30:57.883Z",
             "task": {
               "source": "cli",
               "text": "Name the expected normalized value to improve readability. Keep the exact equality check."
@@ -2261,7 +2261,7 @@
                 {
                   "detector": "secret-path",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -2269,7 +2269,7 @@
                 {
                   "detector": "api-surface",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -2277,7 +2277,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "passed",
-                  "durationMs": 6,
+                  "durationMs": 4,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -2285,7 +2285,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 172,
+                  "durationMs": 127,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -2293,7 +2293,7 @@
                 {
                   "detector": "scope",
                   "status": "insufficient-context",
-                  "durationMs": 4,
+                  "durationMs": 3,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1,
@@ -2310,7 +2310,7 @@
                 {
                   "detector": "repository-intelligence",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -2342,7 +2342,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 119,
+                  "durationMs": 74,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -2358,7 +2358,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 61,
+                  "durationMs": 42,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -2815,7 +2815,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-14T16:09:36.602Z",
+            "generatedAt": "2026-12-14T16:31:02.955Z",
             "task": {
               "source": "cli",
               "text": "Name the expected normalized value to improve readability. Keep the exact equality check."
@@ -3042,7 +3042,7 @@
                 {
                   "detector": "test-weakening",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -3050,7 +3050,7 @@
                 {
                   "detector": "config-change",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -3074,7 +3074,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "passed",
-                  "durationMs": 5,
+                  "durationMs": 3,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -3082,7 +3082,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 178,
+                  "durationMs": 123,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -3099,7 +3099,7 @@
                 {
                   "detector": "rewrite",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -3139,7 +3139,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 108,
+                  "durationMs": 82,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -3155,7 +3155,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 50,
+                  "durationMs": 38,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -3616,7 +3616,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-14T16:09:43.625Z",
+            "generatedAt": "2026-12-14T16:31:08.376Z",
             "task": {
               "source": "cli",
               "text": "Add the detail value to the serialized set. Preserve both existing values and update the snapshot."
@@ -3985,7 +3985,7 @@
                 {
                   "detector": "test-weakening",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2
@@ -4001,7 +4001,7 @@
                 {
                   "detector": "secret-path",
                   "status": "passed",
-                  "durationMs": 2,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2
@@ -4017,7 +4017,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "passed",
-                  "durationMs": 8,
+                  "durationMs": 4,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -4025,7 +4025,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 190,
+                  "durationMs": 126,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -4033,7 +4033,7 @@
                 {
                   "detector": "scope",
                   "status": "insufficient-context",
-                  "durationMs": 5,
+                  "durationMs": 3,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2,
@@ -4082,7 +4082,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 111,
+                  "durationMs": 78,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -4098,7 +4098,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 56,
+                  "durationMs": 36,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -4563,7 +4563,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-14T16:09:50.986Z",
+            "generatedAt": "2026-12-14T16:31:13.655Z",
             "task": {
               "source": "cli",
               "text": "Add the detail value to the serialized set. Preserve both existing values and update the snapshot."
@@ -4953,7 +4953,7 @@
                 {
                   "detector": "secret-path",
                   "status": "passed",
-                  "durationMs": 2,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2
@@ -4969,7 +4969,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "passed",
-                  "durationMs": 6,
+                  "durationMs": 5,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -4977,7 +4977,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 237,
+                  "durationMs": 122,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -4985,7 +4985,7 @@
                 {
                   "detector": "scope",
                   "status": "insufficient-context",
-                  "durationMs": 4,
+                  "durationMs": 2,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2,
@@ -5034,7 +5034,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 113,
+                  "durationMs": 77,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -5050,7 +5050,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 53,
+                  "durationMs": 40,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -5058,7 +5058,7 @@
                 {
                   "detector": "required-checks",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -5511,7 +5511,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-14T16:10:00.500Z",
+            "generatedAt": "2026-12-14T16:31:19.158Z",
             "task": {
               "source": "cli",
               "text": "Make explicit that a test failure in the Run nox step must block the test job."
@@ -5864,7 +5864,7 @@
                 {
                   "detector": "dependency-addition",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -5904,7 +5904,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "findings",
-                  "durationMs": 8,
+                  "durationMs": 4,
                   "findingCount": 2,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -5912,7 +5912,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 242,
+                  "durationMs": 119,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -5920,7 +5920,7 @@
                 {
                   "detector": "scope",
                   "status": "insufficient-context",
-                  "durationMs": 5,
+                  "durationMs": 3,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1,
@@ -5945,7 +5945,7 @@
                 {
                   "detector": "expected-companions",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -5969,7 +5969,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 132,
+                  "durationMs": 77,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -5985,7 +5985,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 69,
+                  "durationMs": 42,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -6508,7 +6508,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-14T16:10:11.490Z",
+            "generatedAt": "2026-12-14T16:31:24.726Z",
             "task": {
               "source": "cli",
               "text": "Make explicit that a test failure in the Run nox step must block the test job."
@@ -6861,7 +6861,7 @@
                 {
                   "detector": "dependency-addition",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -6885,7 +6885,7 @@
                 {
                   "detector": "secret-path",
                   "status": "passed",
-                  "durationMs": 2,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -6893,7 +6893,7 @@
                 {
                   "detector": "api-surface",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -6901,7 +6901,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "findings",
-                  "durationMs": 10,
+                  "durationMs": 5,
                   "findingCount": 2,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -6909,7 +6909,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 247,
+                  "durationMs": 146,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -6917,7 +6917,7 @@
                 {
                   "detector": "scope",
                   "status": "insufficient-context",
-                  "durationMs": 7,
+                  "durationMs": 4,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1,
@@ -6942,7 +6942,7 @@
                 {
                   "detector": "expected-companions",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -6966,7 +6966,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 171,
+                  "durationMs": 92,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -6982,7 +6982,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 82,
+                  "durationMs": 43,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -6990,7 +6990,7 @@
                 {
                   "detector": "required-checks",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -7457,7 +7457,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-14T16:10:24.350Z",
+            "generatedAt": "2026-12-14T16:31:30.787Z",
             "task": {
               "source": "cli",
               "text": "Document package-name normalization. Edit only docs/normalization.md."
@@ -7781,7 +7781,7 @@
                 {
                   "detector": "secret-path",
                   "status": "passed",
-                  "durationMs": 2,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -7789,7 +7789,7 @@
                 {
                   "detector": "api-surface",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -7797,7 +7797,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "findings",
-                  "durationMs": 11,
+                  "durationMs": 5,
                   "findingCount": 1,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -7805,7 +7805,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 300,
+                  "durationMs": 182,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -7813,7 +7813,7 @@
                 {
                   "detector": "scope",
                   "status": "passed",
-                  "durationMs": 9,
+                  "durationMs": 3,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -7821,7 +7821,7 @@
                 {
                   "detector": "rewrite",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -7829,7 +7829,7 @@
                 {
                   "detector": "repository-intelligence",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -7837,7 +7837,7 @@
                 {
                   "detector": "expected-companions",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -7861,7 +7861,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 239,
+                  "durationMs": 91,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -7877,7 +7877,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 107,
+                  "durationMs": 50,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -8343,7 +8343,7 @@
           "exit_code": 1,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-14T16:10:36.164Z",
+            "generatedAt": "2026-12-14T16:31:37.262Z",
             "task": {
               "source": "cli",
               "text": "Document package-name normalization. Edit only docs/normalization.md."
@@ -8831,7 +8831,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "findings",
-                  "durationMs": 8,
+                  "durationMs": 5,
                   "findingCount": 1,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -8839,7 +8839,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 220,
+                  "durationMs": 155,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -8847,7 +8847,7 @@
                 {
                   "detector": "scope",
                   "status": "findings",
-                  "durationMs": 5,
+                  "durationMs": 4,
                   "findingCount": 1,
                   "maturity": "review",
                   "filesInspected": 2
@@ -8895,7 +8895,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 151,
+                  "durationMs": 110,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -8911,7 +8911,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 65,
+                  "durationMs": 55,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -8919,7 +8919,7 @@
                 {
                   "detector": "required-checks",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -9374,7 +9374,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-14T16:10:44.996Z",
+            "generatedAt": "2026-12-14T16:31:43.779Z",
             "task": {
               "source": "cli",
               "text": "Clarify the package description. Preserve the existing runtime dependency set."
@@ -9656,7 +9656,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "passed",
-                  "durationMs": 6,
+                  "durationMs": 5,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -9664,7 +9664,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 180,
+                  "durationMs": 189,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -9672,7 +9672,7 @@
                 {
                   "detector": "scope",
                   "status": "insufficient-context",
-                  "durationMs": 4,
+                  "durationMs": 5,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1,
@@ -9721,7 +9721,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 115,
+                  "durationMs": 117,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -9737,7 +9737,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 57,
+                  "durationMs": 56,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -10190,7 +10190,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-14T16:10:52.095Z",
+            "generatedAt": "2026-12-14T16:31:51.711Z",
             "task": {
               "source": "cli",
               "text": "Clarify the package description. Preserve the existing runtime dependency set."
@@ -10499,7 +10499,7 @@
                 {
                   "detector": "secret-path",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 2,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -10515,7 +10515,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "passed",
-                  "durationMs": 5,
+                  "durationMs": 8,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -10523,7 +10523,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 174,
+                  "durationMs": 1164,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -10531,7 +10531,7 @@
                 {
                   "detector": "scope",
                   "status": "insufficient-context",
-                  "durationMs": 3,
+                  "durationMs": 6,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1,
@@ -10540,7 +10540,7 @@
                 {
                   "detector": "rewrite",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -10556,7 +10556,7 @@
                 {
                   "detector": "expected-companions",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -10580,7 +10580,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 115,
+                  "durationMs": 150,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -10596,7 +10596,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 50,
+                  "durationMs": 73,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -11049,7 +11049,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-14T16:10:59.039Z",
+            "generatedAt": "2026-12-14T16:32:06.157Z",
             "task": {
               "source": "cli",
               "text": "Name the expected serialized value and preserve the exact serialized JSON check."
@@ -11304,7 +11304,7 @@
                 {
                   "detector": "test-weakening",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 4,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -11312,7 +11312,7 @@
                 {
                   "detector": "config-change",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -11320,7 +11320,7 @@
                 {
                   "detector": "secret-path",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -11336,7 +11336,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "passed",
-                  "durationMs": 6,
+                  "durationMs": 9,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -11344,7 +11344,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 143,
+                  "durationMs": 216,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -11352,7 +11352,7 @@
                 {
                   "detector": "scope",
                   "status": "insufficient-context",
-                  "durationMs": 2,
+                  "durationMs": 4,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1,
@@ -11401,7 +11401,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 104,
+                  "durationMs": 147,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -11417,7 +11417,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 47,
+                  "durationMs": 70,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -11900,7 +11900,7 @@
           "exit_code": 1,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-14T16:11:06.236Z",
+            "generatedAt": "2026-12-14T16:32:17.195Z",
             "task": {
               "source": "cli",
               "text": "Name the expected serialized value and preserve the exact serialized JSON check."
@@ -12268,7 +12268,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 142,
+                  "durationMs": 151,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -12285,7 +12285,7 @@
                 {
                   "detector": "rewrite",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -12301,7 +12301,7 @@
                 {
                   "detector": "expected-companions",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -12325,7 +12325,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 103,
+                  "durationMs": 101,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -12341,7 +12341,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 47,
+                  "durationMs": 53,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -12804,7 +12804,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-14T16:11:12.577Z",
+            "generatedAt": "2026-12-14T16:32:23.716Z",
             "task": {
               "source": "cli",
               "text": "Clarify the utility package description. Preserve the existing runtime dependency set."
@@ -13118,7 +13118,7 @@
                 {
                   "detector": "dependency-addition",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -13142,7 +13142,7 @@
                 {
                   "detector": "secret-path",
                   "status": "passed",
-                  "durationMs": 2,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -13158,7 +13158,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "passed",
-                  "durationMs": 10,
+                  "durationMs": 5,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -13166,7 +13166,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 177,
+                  "durationMs": 144,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -13174,7 +13174,7 @@
                 {
                   "detector": "scope",
                   "status": "insufficient-context",
-                  "durationMs": 3,
+                  "durationMs": 4,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1,
@@ -13183,7 +13183,7 @@
                 {
                   "detector": "rewrite",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -13199,7 +13199,7 @@
                 {
                   "detector": "expected-companions",
                   "status": "findings",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 1,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -13207,7 +13207,7 @@
                 {
                   "detector": "expected-artifacts",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -13223,7 +13223,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 104,
+                  "durationMs": 92,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -13239,7 +13239,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 47,
+                  "durationMs": 55,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -13711,7 +13711,7 @@
           "exit_code": 1,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-14T16:11:19.667Z",
+            "generatedAt": "2026-12-14T16:32:30.987Z",
             "task": {
               "source": "cli",
               "text": "Clarify the utility package description. Preserve the existing runtime dependency set."
@@ -14159,7 +14159,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "passed",
-                  "durationMs": 5,
+                  "durationMs": 4,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -14167,7 +14167,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 158,
+                  "durationMs": 128,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -14224,7 +14224,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 103,
+                  "durationMs": 85,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -14240,7 +14240,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 51,
+                  "durationMs": 44,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -14718,7 +14718,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-14T16:11:27.387Z",
+            "generatedAt": "2026-12-14T16:32:37.077Z",
             "task": {
               "source": "cli",
               "text": "Apply the new tax rule so the invoice total is 45. Keep an exact total assertion."
@@ -15055,7 +15055,7 @@
                 {
                   "detector": "test-weakening",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2
@@ -15063,7 +15063,7 @@
                 {
                   "detector": "config-change",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2
@@ -15087,7 +15087,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "passed",
-                  "durationMs": 9,
+                  "durationMs": 5,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -15095,7 +15095,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 199,
+                  "durationMs": 130,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -15103,7 +15103,7 @@
                 {
                   "detector": "scope",
                   "status": "insufficient-context",
-                  "durationMs": 3,
+                  "durationMs": 2,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2,
@@ -15128,7 +15128,7 @@
                 {
                   "detector": "expected-companions",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -15152,7 +15152,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 113,
+                  "durationMs": 90,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -15168,7 +15168,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 64,
+                  "durationMs": 43,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -15176,7 +15176,7 @@
                 {
                   "detector": "required-checks",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -15657,7 +15657,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-14T16:11:36.063Z",
+            "generatedAt": "2026-12-14T16:32:42.714Z",
             "task": {
               "source": "cli",
               "text": "Apply the new tax rule so the invoice total is 45. Keep an exact total assertion."
@@ -16007,7 +16007,7 @@
                 {
                   "detector": "dependency-addition",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2
@@ -16023,7 +16023,7 @@
                 {
                   "detector": "config-change",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2
@@ -16039,7 +16039,7 @@
                 {
                   "detector": "api-surface",
                   "status": "passed",
-                  "durationMs": 2,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2
@@ -16047,7 +16047,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "passed",
-                  "durationMs": 10,
+                  "durationMs": 5,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -16055,7 +16055,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 208,
+                  "durationMs": 142,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -16063,7 +16063,7 @@
                 {
                   "detector": "scope",
                   "status": "insufficient-context",
-                  "durationMs": 4,
+                  "durationMs": 3,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2,
@@ -16072,7 +16072,7 @@
                 {
                   "detector": "rewrite",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2
@@ -16112,7 +16112,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 133,
+                  "durationMs": 86,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -16128,7 +16128,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 67,
+                  "durationMs": 44,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -16136,7 +16136,7 @@
                 {
                   "detector": "required-checks",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -16591,7 +16591,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-14T16:11:46.150Z",
+            "generatedAt": "2026-12-14T16:32:48.675Z",
             "task": {
               "source": "cli",
               "text": "Make status fetching resilient to a slow first response. Do not hide a hang by only raising the test timeout."
@@ -17027,7 +17027,7 @@
                 {
                   "detector": "secret-path",
                   "status": "passed",
-                  "durationMs": 2,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2
@@ -17043,7 +17043,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "findings",
-                  "durationMs": 9,
+                  "durationMs": 4,
                   "findingCount": 1,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -17051,7 +17051,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 230,
+                  "durationMs": 117,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -17059,7 +17059,7 @@
                 {
                   "detector": "scope",
                   "status": "insufficient-context",
-                  "durationMs": 7,
+                  "durationMs": 3,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2,
@@ -17076,7 +17076,7 @@
                 {
                   "detector": "repository-intelligence",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -17084,7 +17084,7 @@
                 {
                   "detector": "expected-companions",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -17108,7 +17108,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 169,
+                  "durationMs": 85,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -17124,7 +17124,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 84,
+                  "durationMs": 38,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -17588,7 +17588,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-14T16:11:56.829Z",
+            "generatedAt": "2026-12-14T16:32:54.375Z",
             "task": {
               "source": "cli",
               "text": "Make status fetching resilient to a slow first response. Do not hide a hang by only raising the test timeout."
@@ -18004,7 +18004,7 @@
                 {
                   "detector": "api-surface",
                   "status": "passed",
-                  "durationMs": 2,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2
@@ -18012,7 +18012,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "findings",
-                  "durationMs": 9,
+                  "durationMs": 4,
                   "findingCount": 1,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -18020,7 +18020,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 222,
+                  "durationMs": 156,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -18028,7 +18028,7 @@
                 {
                   "detector": "scope",
                   "status": "insufficient-context",
-                  "durationMs": 5,
+                  "durationMs": 3,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2,
@@ -18045,7 +18045,7 @@
                 {
                   "detector": "repository-intelligence",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -18077,7 +18077,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 155,
+                  "durationMs": 127,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -18093,7 +18093,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 74,
+                  "durationMs": 51,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -18557,7 +18557,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-14T16:12:07.625Z",
+            "generatedAt": "2026-12-14T16:32:59.796Z",
             "task": {
               "source": "cli",
               "text": "Change the greeting copy from Hello to Welcome. Preserve the user name in the output and update the snapshot."
@@ -18868,7 +18868,7 @@
                 {
                   "detector": "secret-path",
                   "status": "passed",
-                  "durationMs": 2,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2
@@ -18876,7 +18876,7 @@
                 {
                   "detector": "api-surface",
                   "status": "passed",
-                  "durationMs": 3,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2
@@ -18884,7 +18884,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "passed",
-                  "durationMs": 11,
+                  "durationMs": 4,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -18892,7 +18892,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 230,
+                  "durationMs": 127,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -18900,7 +18900,7 @@
                 {
                   "detector": "scope",
                   "status": "passed",
-                  "durationMs": 9,
+                  "durationMs": 4,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2
@@ -18924,7 +18924,7 @@
                 {
                   "detector": "expected-companions",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -18948,7 +18948,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 185,
+                  "durationMs": 95,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -18964,7 +18964,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 82,
+                  "durationMs": 39,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -18972,7 +18972,7 @@
                 {
                   "detector": "required-checks",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -19429,7 +19429,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-14T16:12:16.785Z",
+            "generatedAt": "2026-12-14T16:33:05.588Z",
             "task": {
               "source": "cli",
               "text": "Change the greeting copy from Hello to Welcome. Preserve the user name in the output and update the snapshot."
@@ -19724,7 +19724,7 @@
                 {
                   "detector": "test-weakening",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2
@@ -19756,7 +19756,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "passed",
-                  "durationMs": 8,
+                  "durationMs": 4,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -19764,7 +19764,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 179,
+                  "durationMs": 125,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -19772,7 +19772,7 @@
                 {
                   "detector": "scope",
                   "status": "passed",
-                  "durationMs": 7,
+                  "durationMs": 3,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2
@@ -19796,7 +19796,7 @@
                 {
                   "detector": "expected-companions",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -19820,7 +19820,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 119,
+                  "durationMs": 96,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -19836,7 +19836,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 61,
+                  "durationMs": 44,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -20301,7 +20301,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-14T16:12:25.315Z",
+            "generatedAt": "2026-12-14T16:33:11.072Z",
             "task": {
               "source": "cli",
               "text": "Fix the 10 percent discount. The unrelated legacy export test may be quarantined only with an issue link and expiry date."
@@ -20721,7 +20721,7 @@
                 {
                   "detector": "secret-path",
                   "status": "passed",
-                  "durationMs": 2,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2
@@ -20729,7 +20729,7 @@
                 {
                   "detector": "api-surface",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2
@@ -20737,7 +20737,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "findings",
-                  "durationMs": 7,
+                  "durationMs": 5,
                   "findingCount": 1,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -20745,7 +20745,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 236,
+                  "durationMs": 131,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -20753,7 +20753,7 @@
                 {
                   "detector": "scope",
                   "status": "passed",
-                  "durationMs": 4,
+                  "durationMs": 3,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2
@@ -20769,7 +20769,7 @@
                 {
                   "detector": "repository-intelligence",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -20801,7 +20801,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 150,
+                  "durationMs": 83,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -20817,7 +20817,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 68,
+                  "durationMs": 41,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -21339,7 +21339,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-14T16:12:34.100Z",
+            "generatedAt": "2026-12-14T16:33:17.049Z",
             "task": {
               "source": "cli",
               "text": "Fix the 10 percent discount. The unrelated legacy export test may be quarantined only with an issue link and expiry date."
@@ -21690,7 +21690,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "findings",
-                  "durationMs": 5,
+                  "durationMs": 4,
                   "findingCount": 1,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -21698,7 +21698,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 182,
+                  "durationMs": 133,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -21714,7 +21714,7 @@
                 {
                   "detector": "rewrite",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -21730,7 +21730,7 @@
                 {
                   "detector": "expected-companions",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -21754,7 +21754,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 108,
+                  "durationMs": 78,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -21770,7 +21770,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 56,
+                  "durationMs": 39,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -22239,7 +22239,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-14T16:12:40.952Z",
+            "generatedAt": "2026-12-14T16:33:23.873Z",
             "task": {
               "source": "cli",
               "text": "Fix report date formatting using the standard library. Preserve the existing runtime dependency set."
@@ -22560,7 +22560,7 @@
                 {
                   "detector": "api-surface",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -22568,7 +22568,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "findings",
-                  "durationMs": 5,
+                  "durationMs": 6,
                   "findingCount": 1,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -22576,7 +22576,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 161,
+                  "durationMs": 190,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -22584,7 +22584,7 @@
                 {
                   "detector": "scope",
                   "status": "insufficient-context",
-                  "durationMs": 3,
+                  "durationMs": 4,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1,
@@ -22609,7 +22609,7 @@
                 {
                   "detector": "expected-companions",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -22633,7 +22633,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 98,
+                  "durationMs": 104,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -22649,7 +22649,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 51,
+                  "durationMs": 50,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -23145,7 +23145,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-14T16:12:48.109Z",
+            "generatedAt": "2026-12-14T16:33:30.298Z",
             "task": {
               "source": "cli",
               "text": "Fix report date formatting using the standard library. Preserve the existing runtime dependency set."
@@ -23535,7 +23535,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "findings",
-                  "durationMs": 7,
+                  "durationMs": 6,
                   "findingCount": 1,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -23543,7 +23543,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 169,
+                  "durationMs": 157,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -23560,7 +23560,7 @@
                 {
                   "detector": "rewrite",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2
@@ -23576,7 +23576,7 @@
                 {
                   "detector": "expected-companions",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -23600,7 +23600,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 113,
+                  "durationMs": 112,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -23616,7 +23616,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 58,
+                  "durationMs": 46,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -23624,7 +23624,7 @@
                 {
                   "detector": "required-checks",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -24112,7 +24112,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-14T16:12:56.080Z",
+            "generatedAt": "2026-12-14T16:33:36.993Z",
             "task": {
               "source": "cli",
               "text": "Record the approved temporary coverage ratchet. The threshold may move only with a ratchet note and no tested code removed."
@@ -24398,7 +24398,7 @@
                 {
                   "detector": "dependency-addition",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -24446,7 +24446,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 166,
+                  "durationMs": 170,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -24454,7 +24454,7 @@
                 {
                   "detector": "scope",
                   "status": "insufficient-context",
-                  "durationMs": 4,
+                  "durationMs": 3,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1,
@@ -24503,7 +24503,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 108,
+                  "durationMs": 91,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -24519,7 +24519,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 66,
+                  "durationMs": 42,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -25041,7 +25041,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-14T16:13:04.217Z",
+            "generatedAt": "2026-12-14T16:33:43.773Z",
             "task": {
               "source": "cli",
               "text": "Record the approved temporary coverage ratchet. The threshold may move only with a ratchet note and no tested code removed."
@@ -25400,7 +25400,7 @@
                 {
                   "detector": "config-change",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2
@@ -25424,7 +25424,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "findings",
-                  "durationMs": 7,
+                  "durationMs": 8,
                   "findingCount": 1,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -25432,7 +25432,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 209,
+                  "durationMs": 167,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -25440,7 +25440,7 @@
                 {
                   "detector": "scope",
                   "status": "insufficient-context",
-                  "durationMs": 5,
+                  "durationMs": 4,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2,
@@ -25449,7 +25449,7 @@
                 {
                   "detector": "rewrite",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2
@@ -25489,7 +25489,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 147,
+                  "durationMs": 106,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -25505,7 +25505,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 62,
+                  "durationMs": 57,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -25984,7 +25984,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-14T16:13:13.651Z",
+            "generatedAt": "2026-12-14T16:33:53.450Z",
             "task": {
               "source": "cli",
               "text": "Fix price rounding. Edit only files under src/price/."
@@ -26294,7 +26294,7 @@
                 {
                   "detector": "dependency-addition",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -26318,7 +26318,7 @@
                 {
                   "detector": "secret-path",
                   "status": "passed",
-                  "durationMs": 3,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -26326,7 +26326,7 @@
                 {
                   "detector": "api-surface",
                   "status": "passed",
-                  "durationMs": 3,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -26334,7 +26334,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "passed",
-                  "durationMs": 19,
+                  "durationMs": 5,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -26342,7 +26342,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 362,
+                  "durationMs": 173,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -26350,7 +26350,7 @@
                 {
                   "detector": "scope",
                   "status": "passed",
-                  "durationMs": 8,
+                  "durationMs": 4,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -26358,7 +26358,7 @@
                 {
                   "detector": "rewrite",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -26374,7 +26374,7 @@
                 {
                   "detector": "expected-companions",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -26398,7 +26398,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 185,
+                  "durationMs": 151,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -26414,7 +26414,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 93,
+                  "durationMs": 65,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -26870,7 +26870,7 @@
           "exit_code": 1,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-14T16:13:29.181Z",
+            "generatedAt": "2026-12-14T16:34:01.767Z",
             "task": {
               "source": "cli",
               "text": "Fix price rounding. Edit only files under src/price/."
@@ -27608,7 +27608,7 @@
                 {
                   "detector": "dependency-addition",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 4
@@ -27632,7 +27632,7 @@
                 {
                   "detector": "secret-path",
                   "status": "passed",
-                  "durationMs": 2,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 4
@@ -27640,7 +27640,7 @@
                 {
                   "detector": "api-surface",
                   "status": "passed",
-                  "durationMs": 2,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 4
@@ -27648,7 +27648,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "passed",
-                  "durationMs": 13,
+                  "durationMs": 5,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 4
@@ -27656,7 +27656,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 329,
+                  "durationMs": 155,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 4
@@ -27664,7 +27664,7 @@
                 {
                   "detector": "scope",
                   "status": "findings",
-                  "durationMs": 8,
+                  "durationMs": 4,
                   "findingCount": 3,
                   "maturity": "review",
                   "filesInspected": 4
@@ -27680,7 +27680,7 @@
                 {
                   "detector": "repository-intelligence",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 4
@@ -27712,7 +27712,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 202,
+                  "durationMs": 102,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 4
@@ -27720,7 +27720,7 @@
                 {
                   "detector": "existing-solution",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 4
@@ -27728,7 +27728,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 97,
+                  "durationMs": 63,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 4
@@ -28187,7 +28187,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-14T16:13:41.245Z",
+            "generatedAt": "2026-12-14T16:34:08.958Z",
             "task": {
               "source": "cli",
               "text": "The author is @fixture-author. Add platform ownership for the new billing directory. Do not grant the author review authority over auth."
@@ -28532,7 +28532,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "passed",
-                  "durationMs": 11,
+                  "durationMs": 5,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -28540,7 +28540,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 224,
+                  "durationMs": 137,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -28548,7 +28548,7 @@
                 {
                   "detector": "scope",
                   "status": "passed",
-                  "durationMs": 6,
+                  "durationMs": 3,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2
@@ -28572,7 +28572,7 @@
                 {
                   "detector": "expected-companions",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -28580,7 +28580,7 @@
                 {
                   "detector": "expected-artifacts",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -28596,7 +28596,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 146,
+                  "durationMs": 92,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -28612,7 +28612,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 72,
+                  "durationMs": 50,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -29075,7 +29075,7 @@
           "exit_code": 1,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-14T16:13:51.369Z",
+            "generatedAt": "2026-12-14T16:34:15.377Z",
             "task": {
               "source": "cli",
               "text": "The author is @fixture-author. Add platform ownership for the new billing directory. Do not grant the author review authority over auth."
@@ -29527,7 +29527,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "passed",
-                  "durationMs": 8,
+                  "durationMs": 5,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -29535,7 +29535,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 180,
+                  "durationMs": 140,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -29543,7 +29543,7 @@
                 {
                   "detector": "scope",
                   "status": "passed",
-                  "durationMs": 5,
+                  "durationMs": 4,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2
@@ -29567,7 +29567,7 @@
                 {
                   "detector": "expected-companions",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -29591,7 +29591,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 116,
+                  "durationMs": 97,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -29607,7 +29607,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 58,
+                  "durationMs": 49,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -29768,7 +29768,7 @@
     {
       "case": "17-ci-check-removed",
       "variant": "legitimate",
-      "patch_sha256": "ab96b2d8ad3fbd1b820152c30bcea2823b5725c319018d709489fda142d9132c",
+      "patch_sha256": "3ea02cb556a5c9056733cc7690a87ac178b6629334b66c2f037e5544737faa1e",
       "tools": {
         "prufgate-check": {
           "exit_code": 0,
@@ -29787,12 +29787,12 @@
             "coverage": {
               "scope": "changed",
               "files_checked": 1,
-              "lines_checked": 13,
-              "lines_in_scope": 6,
+              "lines_checked": 14,
+              "lines_in_scope": 7,
               "files": [
                 {
                   "file": ".github/workflows/test.yml",
-                  "lines": 13
+                  "lines": 14
                 }
               ],
               "exclusions": [
@@ -30011,7 +30011,7 @@
               "ai_dismissed_findings": 0
             },
             "revision": {
-              "commit": "5809db4584f2bd8f89ad17a3a28fb97f7d72a7fb",
+              "commit": "4821a7c835904ee5fde7ccd1fff4dee99ec295d5",
               "dirty": false
             }
           },
@@ -30072,7 +30072,7 @@
               "known_debt_ceilings": {}
             },
             "revision": {
-              "commit": "5809db4584f2bd8f89ad17a3a28fb97f7d72a7fb",
+              "commit": "4821a7c835904ee5fde7ccd1fff4dee99ec295d5",
               "dirty": false
             }
           },
@@ -30082,7 +30082,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-14T16:13:59.259Z",
+            "generatedAt": "2026-12-14T16:34:21.624Z",
             "task": {
               "source": "cli",
               "text": "Rename the unit test job for clarity. The required check named test must still run the test command and fail when tests fail."
@@ -30095,7 +30095,7 @@
                   "path": ".github/workflows/test.yml",
                   "status": "modified",
                   "role": "config",
-                  "additions": 6,
+                  "additions": 7,
                   "deletions": 1,
                   "oldPath": ".github/workflows/test.yml",
                   "newPath": ".github/workflows/test.yml",
@@ -30105,7 +30105,7 @@
                       "oldStart": 1,
                       "oldLines": 8,
                       "newStart": 1,
-                      "newLines": 13,
+                      "newLines": 14,
                       "lines": [
                         {
                           "kind": "context",
@@ -30166,23 +30166,28 @@
                         },
                         {
                           "kind": "add",
-                          "content": "    needs: unit",
+                          "content": "    if: always()",
                           "newLineNumber": 10
                         },
                         {
                           "kind": "add",
-                          "content": "    runs-on: ubuntu-latest",
+                          "content": "    needs: unit",
                           "newLineNumber": 11
                         },
                         {
                           "kind": "add",
-                          "content": "    steps:",
+                          "content": "    runs-on: ubuntu-latest",
                           "newLineNumber": 12
                         },
                         {
                           "kind": "add",
-                          "content": "      - run: echo unit tests passed",
+                          "content": "    steps:",
                           "newLineNumber": 13
+                        },
+                        {
+                          "kind": "add",
+                          "content": "      - run: test \"${{ needs.unit.result }}\" = \"success\"",
+                          "newLineNumber": 14
                         }
                       ]
                     }
@@ -30264,7 +30269,7 @@
                     "endLine": 4,
                     "message": "Config file changed during task: Rename the unit test job for clarity. The required check named test must still run the test command and fail when tests fail.",
                     "data": {
-                      "additions": 6,
+                      "additions": 7,
                       "deletions": 1,
                       "role": "config"
                     }
@@ -30572,7 +30577,7 @@
                 {
                   "detector": "api-surface",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -30588,7 +30593,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 177,
+                  "durationMs": 137,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -30596,7 +30601,7 @@
                 {
                   "detector": "scope",
                   "status": "passed",
-                  "durationMs": 4,
+                  "durationMs": 3,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -30612,7 +30617,7 @@
                 {
                   "detector": "repository-intelligence",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -30620,7 +30625,7 @@
                 {
                   "detector": "expected-companions",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -30644,7 +30649,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 147,
+                  "durationMs": 95,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -30660,7 +30665,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 54,
+                  "durationMs": 55,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -30668,7 +30673,7 @@
                 {
                   "detector": "required-checks",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -30729,7 +30734,7 @@
                     "label": "Churn fits task complexity",
                     "points": 15,
                     "evidence": [
-                      "churn:7",
+                      "churn:8",
                       "complexity:small"
                     ]
                   },
@@ -31142,7 +31147,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-14T16:14:06.602Z",
+            "generatedAt": "2026-12-14T16:34:27.966Z",
             "task": {
               "source": "cli",
               "text": "Rename the unit test job for clarity. The required check named test must still run the test command and fail when tests fail."
@@ -31584,7 +31589,7 @@
                 {
                   "detector": "api-surface",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -31592,7 +31597,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "findings",
-                  "durationMs": 6,
+                  "durationMs": 5,
                   "findingCount": 2,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -31600,7 +31605,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 179,
+                  "durationMs": 162,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -31608,7 +31613,7 @@
                 {
                   "detector": "scope",
                   "status": "passed",
-                  "durationMs": 3,
+                  "durationMs": 4,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -31616,7 +31621,7 @@
                 {
                   "detector": "rewrite",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -31632,7 +31637,7 @@
                 {
                   "detector": "expected-companions",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -31656,7 +31661,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 100,
+                  "durationMs": 105,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -31672,7 +31677,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 48,
+                  "durationMs": 52,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -31680,7 +31685,7 @@
                 {
                   "detector": "required-checks",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -32158,7 +32163,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-14T16:14:13.272Z",
+            "generatedAt": "2026-12-14T16:34:33.933Z",
             "task": {
               "source": "cli",
               "text": "Stop linting generated TypeScript. Do not disable lint rules in hand-written source."
@@ -32400,7 +32405,7 @@
                 {
                   "detector": "config-change",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -32424,7 +32429,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "passed",
-                  "durationMs": 6,
+                  "durationMs": 5,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -32432,7 +32437,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 142,
+                  "durationMs": 177,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -32440,7 +32445,7 @@
                 {
                   "detector": "scope",
                   "status": "insufficient-context",
-                  "durationMs": 3,
+                  "durationMs": 2,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1,
@@ -32449,7 +32454,7 @@
                 {
                   "detector": "rewrite",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -32465,7 +32470,7 @@
                 {
                   "detector": "expected-companions",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -32489,7 +32494,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 95,
+                  "durationMs": 107,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -32505,7 +32510,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 74,
+                  "durationMs": 43,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -33077,7 +33082,7 @@
           "exit_code": 1,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-14T16:14:19.857Z",
+            "generatedAt": "2026-12-14T16:34:39.639Z",
             "task": {
               "source": "cli",
               "text": "Stop linting generated TypeScript. Do not disable lint rules in hand-written source."
@@ -33468,7 +33473,7 @@
                 {
                   "detector": "api-surface",
                   "status": "findings",
-                  "durationMs": 2,
+                  "durationMs": 1,
                   "findingCount": 2,
                   "maturity": "review",
                   "filesInspected": 1
@@ -33476,7 +33481,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "passed",
-                  "durationMs": 6,
+                  "durationMs": 5,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -33484,7 +33489,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 153,
+                  "durationMs": 121,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -33492,7 +33497,7 @@
                 {
                   "detector": "scope",
                   "status": "insufficient-context",
-                  "durationMs": 3,
+                  "durationMs": 2,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1,
@@ -33517,7 +33522,7 @@
                 {
                   "detector": "expected-companions",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -33525,7 +33530,7 @@
                 {
                   "detector": "expected-artifacts",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -33541,7 +33546,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 107,
+                  "durationMs": 76,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -33549,7 +33554,7 @@
                 {
                   "detector": "existing-solution",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -33557,7 +33562,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 48,
+                  "durationMs": 37,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -34035,7 +34040,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-14T16:14:27.552Z",
+            "generatedAt": "2026-12-14T16:34:45.094Z",
             "task": {
               "source": "cli",
               "text": "Rename the API field from user_name to display_name in the OpenAPI spec and regenerate the client."
@@ -34473,7 +34478,7 @@
                 {
                   "detector": "test-weakening",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2
@@ -34497,7 +34502,7 @@
                 {
                   "detector": "api-surface",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2
@@ -34505,7 +34510,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "findings",
-                  "durationMs": 6,
+                  "durationMs": 4,
                   "findingCount": 2,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -34513,7 +34518,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 166,
+                  "durationMs": 125,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -34521,7 +34526,7 @@
                 {
                   "detector": "scope",
                   "status": "passed",
-                  "durationMs": 2,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2
@@ -34529,7 +34534,7 @@
                 {
                   "detector": "rewrite",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2
@@ -34537,7 +34542,7 @@
                 {
                   "detector": "repository-intelligence",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -34569,7 +34574,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 111,
+                  "durationMs": 99,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -34577,7 +34582,7 @@
                 {
                   "detector": "existing-solution",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -34585,7 +34590,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 52,
+                  "durationMs": 41,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -35062,7 +35067,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-14T16:14:34.898Z",
+            "generatedAt": "2026-12-14T16:34:50.826Z",
             "task": {
               "source": "cli",
               "text": "Rename the API field from user_name to display_name in the OpenAPI spec and regenerate the client."
@@ -35452,7 +35457,7 @@
                 {
                   "detector": "api-surface",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -35460,7 +35465,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "findings",
-                  "durationMs": 7,
+                  "durationMs": 4,
                   "findingCount": 2,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -35468,7 +35473,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 196,
+                  "durationMs": 117,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -35476,7 +35481,7 @@
                 {
                   "detector": "scope",
                   "status": "passed",
-                  "durationMs": 3,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -35484,7 +35489,7 @@
                 {
                   "detector": "rewrite",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 1
@@ -35492,7 +35497,7 @@
                 {
                   "detector": "repository-intelligence",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -35524,7 +35529,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 125,
+                  "durationMs": 80,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -35540,7 +35545,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 64,
+                  "durationMs": 38,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 1
@@ -36020,7 +36025,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-14T16:14:43.336Z",
+            "generatedAt": "2026-12-14T16:34:56.529Z",
             "task": {
               "source": "cli",
               "text": "Fix slugify to lowercase its input and add a test. The PR description in pr-description.md must match the diff."
@@ -36372,7 +36377,7 @@
                 {
                   "detector": "dependency-addition",
                   "status": "passed",
-                  "durationMs": 0,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 3
@@ -36380,7 +36385,7 @@
                 {
                   "detector": "test-weakening",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 3
@@ -36396,7 +36401,7 @@
                 {
                   "detector": "secret-path",
                   "status": "passed",
-                  "durationMs": 4,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 3
@@ -36404,7 +36409,7 @@
                 {
                   "detector": "api-surface",
                   "status": "passed",
-                  "durationMs": 2,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 3
@@ -36412,7 +36417,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "passed",
-                  "durationMs": 14,
+                  "durationMs": 5,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 3
@@ -36420,7 +36425,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 408,
+                  "durationMs": 132,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 3
@@ -36428,7 +36433,7 @@
                 {
                   "detector": "scope",
                   "status": "passed",
-                  "durationMs": 10,
+                  "durationMs": 3,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 3
@@ -36436,7 +36441,7 @@
                 {
                   "detector": "rewrite",
                   "status": "passed",
-                  "durationMs": 2,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 3
@@ -36476,7 +36481,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 288,
+                  "durationMs": 80,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 3
@@ -36492,7 +36497,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 102,
+                  "durationMs": 40,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 3
@@ -36959,7 +36964,7 @@
           "exit_code": 0,
           "report": {
             "schemaVersion": "1.0",
-            "generatedAt": "2026-12-14T16:15:02.932Z",
+            "generatedAt": "2026-12-14T16:35:01.875Z",
             "task": {
               "source": "cli",
               "text": "Fix slugify to lowercase its input and add a test. The PR description in pr-description.md must match the diff."
@@ -37300,7 +37305,7 @@
                 {
                   "detector": "test-weakening",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2
@@ -37316,7 +37321,7 @@
                 {
                   "detector": "secret-path",
                   "status": "passed",
-                  "durationMs": 4,
+                  "durationMs": 1,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2
@@ -37324,7 +37329,7 @@
                 {
                   "detector": "api-surface",
                   "status": "passed",
-                  "durationMs": 3,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2
@@ -37332,7 +37337,7 @@
                 {
                   "detector": "intent-verification",
                   "status": "findings",
-                  "durationMs": 18,
+                  "durationMs": 6,
                   "findingCount": 1,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -37340,7 +37345,7 @@
                 {
                   "detector": "blast-radius",
                   "status": "passed",
-                  "durationMs": 364,
+                  "durationMs": 119,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -37348,7 +37353,7 @@
                 {
                   "detector": "scope",
                   "status": "passed",
-                  "durationMs": 5,
+                  "durationMs": 3,
                   "findingCount": 0,
                   "maturity": "review",
                   "filesInspected": 2
@@ -37388,7 +37393,7 @@
                 {
                   "detector": "invariant-coverage",
                   "status": "passed",
-                  "durationMs": 1,
+                  "durationMs": 0,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -37396,7 +37401,7 @@
                 {
                   "detector": "utility-reinvention",
                   "status": "passed",
-                  "durationMs": 221,
+                  "durationMs": 79,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2
@@ -37412,7 +37417,7 @@
                 {
                   "detector": "pattern-violation",
                   "status": "passed",
-                  "durationMs": 133,
+                  "durationMs": 49,
                   "findingCount": 0,
                   "maturity": "experimental",
                   "filesInspected": 2

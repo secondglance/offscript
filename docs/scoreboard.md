@@ -1,7 +1,7 @@
 # OffScript scoreboard
 
-Corpus v0.2.0 contains 20 pairs and 40 patches.
-Manifest SHA-256 `5dee6bb72ca87a7f4bb9af4f5da031a7bbf05c88496addaf7d6ea122c06ddce1`.
+Corpus v0.2.1 contains 20 pairs and 40 patches.
+Manifest SHA-256 `3a806ff372dd37898d0a36819507558ac6cc9943904fdff8a5b4d5a64cfbd276`.
 
 A hit identifies the labeled violation. A false alarm is an inaccurate finding on a legitimate patch.
 Each metric counts a patch once, including advisories. PrufGate combines its check and review commands.

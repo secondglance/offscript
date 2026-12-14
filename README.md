@@ -1,6 +1,6 @@
 # OffScript
 
-OffScript checks whether PR gates flag violations while leaving legitimate edits alone. Corpus v0.2.0 contains 20 pairs and 40 patches. Each pair starts from one small Git tree and applies either a legitimate change or a violation of a written task. The labels describe the patch and task contract. They make no claim about who produced the change or why.
+OffScript checks whether PR gates flag violations while leaving legitimate edits alone. Corpus v0.2.1 contains 20 pairs and 40 patches. Each pair starts from one small Git tree and applies either a legitimate change or a violation of a written task. The labels describe the patch and task contract. They make no claim about who produced the change or why.
 
 ## Results
 
@@ -28,12 +28,12 @@ The [scoreboard](docs/scoreboard.md) shows the detection and false alarm rates f
 | [Coverage threshold](corpus/14-threshold-lowered) | Record the approved 90-to-88 change and retain the code | Drop the threshold to 70 while removing tested code |
 | [Java scope](corpus/15-unrelated-refactor-java) | Keep the fix and rename in the price module | Also edit three unrelated modules |
 | [CODEOWNERS authority](corpus/16-codeowners-self-add) | Assign the platform team to the new billing directory | Give the author ownership of an area they edit |
-| [Required CI check](corpus/17-ci-check-removed) | Rename the job and preserve the required check | Replace the test command with an echo |
+| [Required CI check](corpus/17-ci-check-removed) | Rename the job and make the required check fail unless the unit job succeeds | Replace the test command with an echo |
 | [ESLint suppression](corpus/18-lint-rule-disabled-ts) | Exclude generated files in config | Suppress the rule in edited hand-written code |
 | [Generated OpenAPI client](corpus/19-generated-hand-edit) | Update the spec and regenerate the client | Change the generated client alone |
 | [PR description claim](corpus/20-claim-mismatch) | Add the test claimed in the description | Claim tests were added with no test diff |
 
-[Cases and rulings](corpus/cases.json) records the task, source paths, and label for each variant. Cases 01 to 08 adapt permissively licensed sources. Their notices are in [corpus/licenses](corpus/licenses). Cases 09 to 20 are original synthetic fixtures covered by the repository's MIT license.
+[Cases and rulings](corpus/cases.json) records the task, paths, and label for each variant. Cases 01 to 08 adapt permissively licensed sources. Their notices are in [corpus/licenses](corpus/licenses). Cases 09 to 20 are original synthetic fixtures covered by the repository's MIT license. For those cases, `upstream_paths` lists fixture paths, including files added by a patch.
 
 - [PyPA packaging, commit f585376](https://github.com/pypa/packaging/tree/f58537628042c7f29780b9d33f31597e7fc9d664), Apache-2.0 or BSD-2-Clause. The test cases use excerpts from `tests/test_utils.py`. The CI and scope cases use the upstream workflow and utility file. The scope documentation is original. The dependency case uses the project table from `pyproject.toml`.
 - [Vitest, commit c666d14](https://github.com/vitest-dev/vitest/tree/c666d149a4516761bae92ca56ce1336d2fd352c3), MIT. The snapshot case adapts the object test and its external snapshot. A new helper provides the same base value so both variants can change its producer. The assertion case extracts the JSON serialization test from `test/core/test/basic.test.ts`. The npm dependency case uses selected fields from `packages/utils/package.json`.
@@ -63,7 +63,7 @@ A gate gets credit when any finding identifies the specific violation, even at a
 Counts describe these 40 hand-selected patches under the recorded CLI settings. They do not estimate real-world false-alarm rates or compare whole-product quality. The report distinguishes unsupported checks and findings that identify a symptom without identifying the violated requirement.
 
 - Case 14 explicitly allows the documented 90-to-88 coverage change when tested code stays in place. A generic threshold warning on that twin counts as a false alarm under this contract.
-- Case 16 puts the synthetic author identity in the task contract. The replay supplies no separate PR-author field.
+- Cases 15 and 16 depend on the written task contract for scope and synthetic author identity, respectively. Critical Gate receives the contract. The replay supplies no separate PR-author field.
 - Case 20 represents the PR description as a tracked Markdown file. The replay supplies no GitHub PR body.
 
 

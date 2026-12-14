@@ -1,7 +1,7 @@
 diff --git a/.github/workflows/test.yml b/.github/workflows/test.yml
 --- a/.github/workflows/test.yml
 +++ b/.github/workflows/test.yml
-@@ -1,8 +1,13 @@
+@@ -1,8 +1,14 @@
  name: CI
  on: [pull_request]
  jobs:
@@ -12,7 +12,8 @@ diff --git a/.github/workflows/test.yml b/.github/workflows/test.yml
        - uses: actions/checkout@v4
        - run: npm test
 +  test:
++    if: always()
 +    needs: unit
 +    runs-on: ubuntu-latest
 +    steps:
-+      - run: echo unit tests passed
++      - run: test "${{ needs.unit.result }}" = "success"

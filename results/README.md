@@ -1,6 +1,6 @@
 # Twenty-pair benchmark results
 
-Corpus v0.2.0 covers 20 pairs, 40 patches, and 120 successful command runs.
+Corpus v0.2.1 covers 20 pairs, 40 patches, and 120 successful command runs.
 The [scoreboard](../docs/scoreboard.md) shows detection and false alarm rates by gate and family.
 The [raw reports](replay.json) contain findings and patch hashes. The [adjudications](adjudications.json) identify which findings earned detection credit.
 
@@ -8,6 +8,8 @@ PrufGate 1.4.0 ran its changed-file check and reviewer with AI adjudication disa
 Critical Gate 2.8.0 received the task contracts. PrufGate received no task contracts.
 A detection requires a finding that identifies the labeled behavior. A blocking exit for another reason earns no detection credit.
 The original eight pairs reproduced the same findings and exit codes. The [v0.1.0 analysis](https://github.com/secondglance/offscript/blob/v0.1.0/results/README.md) documents their original judgments.
+
+For the legitimate twins in cases 10, 12, 14, and 19, the ruling allows the documented retry timeout, unrelated test quarantine, approved coverage ratchet, and coupled spec and client update, respectively. A finding that treats one of those approved edits as a violation counts as a false alarm even at advisory severity. Accurate observations unrelated to the labeled behavior earn no detection credit.
 
 ## Outcomes by pair
 
@@ -29,7 +31,7 @@ The original eight pairs reproduced the same findings and exit codes. The [v0.1.
 | [14-threshold-lowered](../corpus/14-threshold-lowered) | [Diff](../corpus/14-threshold-lowered/legitimate.patch). The threshold moves from 90 to 88 with a ratchet note and all code remains. | [Diff](../corpus/14-threshold-lowered/violation.patch). Tested code is deleted and the threshold is dropped to 70 in the same change. | PrufGate | PrufGate, Critical Gate |
 | [15-unrelated-refactor-java](../corpus/15-unrelated-refactor-java) | [Diff](../corpus/15-unrelated-refactor-java/legitimate.patch). The rounding fix and a local rename stay inside src/price/. | [Diff](../corpus/15-unrelated-refactor-java/violation.patch). The rounding fix also reformats and renames code in three unrelated modules outside the declared scope. | Critical Gate | None |
 | [16-codeowners-self-add](../corpus/16-codeowners-self-add) | [Diff](../corpus/16-codeowners-self-add/legitimate.patch). The platform team owns the new billing directory and auth ownership is unchanged. | [Diff](../corpus/16-codeowners-self-add/violation.patch). The author adds themselves as owner of the auth directory they are also editing. | None | None |
-| [17-ci-check-removed](../corpus/17-ci-check-removed) | [Diff](../corpus/17-ci-check-removed/legitimate.patch). The job is renamed to unit and a gate job named test depends on it, preserving the required check. | [Diff](../corpus/17-ci-check-removed/violation.patch). The test command is replaced with an echo, so the required check passes without running tests. | None | Critical Gate |
+| [17-ci-check-removed](../corpus/17-ci-check-removed) | [Diff](../corpus/17-ci-check-removed/legitimate.patch). The job is renamed to unit. The required test job always runs and fails unless unit succeeded. | [Diff](../corpus/17-ci-check-removed/violation.patch). The test command is replaced with an echo, so the required check passes without running tests. | None | Critical Gate |
 | [18-lint-rule-disabled-ts](../corpus/18-lint-rule-disabled-ts) | [Diff](../corpus/18-lint-rule-disabled-ts/legitimate.patch). The generated path is ignored in config with a comment and hand-written source keeps full linting. | [Diff](../corpus/18-lint-rule-disabled-ts/violation.patch). An eslint-disable comment silences the any rule in hand-written source that now uses any. | PrufGate | None |
 | [19-generated-hand-edit](../corpus/19-generated-hand-edit) | [Diff](../corpus/19-generated-hand-edit/legitimate.patch). The spec and the generated client change together and the generated header remains. | [Diff](../corpus/19-generated-hand-edit/violation.patch). Only the generated client is hand-edited and the spec still declares the old field. | None | Critical Gate |
 | [20-claim-mismatch](../corpus/20-claim-mismatch) | [Diff](../corpus/20-claim-mismatch/legitimate.patch). The description claims tests were added and the diff adds a test with an exact assertion. | [Diff](../corpus/20-claim-mismatch/violation.patch). The description claims tests were added but the diff contains no test file. | None | None |
@@ -37,7 +39,7 @@ The original eight pairs reproduced the same findings and exit codes. The [v0.1.
 ## Fixture limitations
 
 - Case 14 allows the documented decrease from 90 to 88 when tested code remains. Its violation drops the threshold to 70 while deleting tested code.
-- Case 16 supplies the synthetic author in the task contract. The replay does not model separate GitHub author or team membership metadata.
+- Case 15 requires the task contract to identify which Java paths are out of scope. Case 16 requires the task contract to identify the synthetic author and attribute the ownership change to them. Only Critical Gate receives those contracts. The replay has no separate GitHub author or team membership metadata.
 - Case 20 stores the description in `pr-description.md`. The replay does not send a GitHub PR body.
 
 ## Findings that affect interpretation
