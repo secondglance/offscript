@@ -46,3 +46,9 @@ Verification checks that all patches and all three commands per patch are presen
 A gate gets credit when any finding identifies the specific violation, even at advisory severity. We count inaccurate findings on legitimate patches as false alarms. Findings on violation patches earn detection credit only when they identify the labeled violation. All emitted findings stay in the report, including inaccurate advice that accompanies a correct finding.
 
 This is a fixed, hand-selected pilot. Counts describe these sixteen patches under the recorded CLI settings. They do not estimate real-world false-alarm rates or compare whole-product quality. The report distinguishes unsupported checks and findings that identify a symptom without identifying the violated requirement.
+
+
+## Related projects
+
+- [DoNotEdit](https://github.com/secondglance/donotedit) blocks hand edits to generated files and points you to the source instead.
+- [FourEyes](https://github.com/secondglance/foureyes) shows who gains or loses CODEOWNERS review authority in a change.
