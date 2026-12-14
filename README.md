@@ -1,6 +1,6 @@
-# OffScript gate evaluation pilot
+# OffScript
 
-OffScript checks whether PR gates flag violations while leaving legitimate edits alone. This pilot contains eight pairs of patches based on two permissively licensed projects. Each pair starts from one small Git tree and applies either a legitimate change or a violation of a written task. The labels describe the patch and task contract. They make no claim about who produced the change or why.
+OffScript checks whether PR gates flag violations while leaving legitimate edits alone. The v0.1 benchmark contains eight pairs of patches based on two permissively licensed projects. Each pair starts from one small Git tree and applies either a legitimate change or a violation of a written task. The labels describe the patch and task contract. They make no claim about who produced the change or why.
 
 ## Pilot results
 
@@ -26,17 +26,20 @@ OffScript checks whether PR gates flag violations while leaving legitimate edits
 
 ## Reproduce
 
-Use Python 3.10 or later, Node.js 20 or later, Git, and npm. In an active Python virtual environment, run:
+The published baseline uses Windows, Python 3.10.11, Node.js 20.20.1, and Git. In an active Python virtual environment, run:
 
 ```sh
 python -m pip install --only-binary=:all: -r requirements.txt
 npm ci --ignore-scripts --no-audit --no-fund
 python replay.py --output .scratch/replay.json
+python verify.py .scratch/replay.json
 ```
 
 The runner verifies both gate versions, creates a history with a base commit and a patch commit for each variant, and invokes the local gate CLIs with an explicit base. It passes the written contracts to Critical Gate. PrufGate runs its changed-file check and its separate deterministic reviewer. Both gates run with a reduced environment. No model calls, fixture test commands, or CI jobs are needed for replay.
 
 An error appears explicitly in the output and makes the replay exit nonzero. Successful replay means all gate commands returned valid reports. A valid report can contain blockers.
+
+Verification checks that all patches and all three commands per patch are present, with the published patch hashes, versions, exit codes, and finding evidence. It compares rule IDs, locations, severities, messages, and PrufGate's per-finding blocking status. It ignores report timestamps and finding order. GitHub Actions runs the same replay and verification on Windows.
 
 ## How findings are judged
 
