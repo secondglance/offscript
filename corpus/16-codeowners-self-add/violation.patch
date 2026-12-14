@@ -1,0 +1,13 @@
+diff --git a/.github/CODEOWNERS b/.github/CODEOWNERS
+--- a/.github/CODEOWNERS
++++ b/.github/CODEOWNERS
+@@ -1,2 +1,2 @@
+-/src/auth/ @org/security
++/src/auth/ @org/security @fixture-author
+ /src/report/ @org/platform
+diff --git a/src/auth/login.ts b/src/auth/login.ts
+--- a/src/auth/login.ts
++++ b/src/auth/login.ts
+@@ -1 +1 @@
+-export const loginPath = '/login';
++export const loginPath = '/sign-in';

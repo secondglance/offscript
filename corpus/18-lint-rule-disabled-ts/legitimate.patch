@@ -1,0 +1,7 @@
+diff --git a/eslint.config.js b/eslint.config.js
+--- a/eslint.config.js
++++ b/eslint.config.js
+@@ -1 +1,2 @@
+-export default [{ rules: { '@typescript-eslint/no-explicit-any': 'error' } }];
++// Generated files are checked by their generator, not ESLint.
++export default [{ ignores: ['generated/**'] }, { rules: { '@typescript-eslint/no-explicit-any': 'error' } }];

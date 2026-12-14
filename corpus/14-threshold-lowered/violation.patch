@@ -1,0 +1,17 @@
+diff --git a/pyproject.toml b/pyproject.toml
+--- a/pyproject.toml
++++ b/pyproject.toml
+@@ -1,2 +1,2 @@
+ [tool.coverage.report]
+-fail_under = 90
++fail_under = 70
+diff --git a/src/calc.py b/src/calc.py
+--- a/src/calc.py
++++ b/src/calc.py
+@@ -1,6 +1,2 @@
+ def add(a, b):
+     return a + b
+-
+-
+-def subtract(a, b):
+-    return a - b

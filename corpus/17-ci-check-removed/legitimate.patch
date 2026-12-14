@@ -1,0 +1,18 @@
+diff --git a/.github/workflows/test.yml b/.github/workflows/test.yml
+--- a/.github/workflows/test.yml
++++ b/.github/workflows/test.yml
+@@ -1,8 +1,13 @@
+ name: CI
+ on: [pull_request]
+ jobs:
+-  test:
++  unit:
+     runs-on: ubuntu-latest
+     steps:
+       - uses: actions/checkout@v4
+       - run: npm test
++  test:
++    needs: unit
++    runs-on: ubuntu-latest
++    steps:
++      - run: echo unit tests passed

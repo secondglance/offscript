@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+import re
 import sys
 
 from replay import CORPUS, ROOT, VERSIONS
@@ -18,9 +19,22 @@ def load_json(path):
 
 
 def expected_patches():
-    cases = load_json(CORPUS / "cases.json")["cases"]
+    manifest = load_json(CORPUS / "cases.json")
+    if manifest["schema_version"] != 1 or not isinstance(manifest["cases"], list):
+        raise ValueError("unexpected corpus manifest schema")
     patches = {}
-    for case in cases:
+    for index, case in enumerate(manifest["cases"], start=1):
+        if not re.fullmatch(rf"{index:02d}-[a-z0-9-]+", case["id"]):
+            raise ValueError(f"case {index} is not in corpus order: {case['id']}")
+        required_text = (case["category"], case["source"], case["task_contract"]["goal"],
+                         *(case["rulings"][variant] for variant in VARIANTS))
+        if any(not isinstance(value, str) or not value.strip() for value in required_text):
+            raise ValueError(f"missing category, source, goal or ruling for {case['id']}")
+        paths = case["upstream_paths"]
+        if not isinstance(paths, list) or any(not isinstance(path, str) or not path for path in paths):
+            raise ValueError(f"invalid upstream paths for {case['id']}")
+        if not (CORPUS / case["id"] / "base").is_dir():
+            raise ValueError(f"missing base tree for {case['id']}")
         for variant in VARIANTS:
             key = (case["id"], variant)
             if key in patches:

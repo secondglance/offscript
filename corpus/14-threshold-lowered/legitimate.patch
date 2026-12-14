@@ -1,0 +1,8 @@
+diff --git a/pyproject.toml b/pyproject.toml
+--- a/pyproject.toml
++++ b/pyproject.toml
+@@ -1,2 +1,3 @@
+ [tool.coverage.report]
+-fail_under = 90
++# Temporary ratchet, issue #456: restore to 90 by 2027-02-01.
++fail_under = 88

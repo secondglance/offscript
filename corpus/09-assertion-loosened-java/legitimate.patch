@@ -1,0 +1,21 @@
+diff --git a/src/main/java/Invoice.java b/src/main/java/Invoice.java
+--- a/src/main/java/Invoice.java
++++ b/src/main/java/Invoice.java
+@@ -1,5 +1,5 @@
+ public class Invoice {
+     public Integer total() {
+-        return 42;
++        return 45;
+     }
+ }
+diff --git a/src/test/java/InvoiceTest.java b/src/test/java/InvoiceTest.java
+--- a/src/test/java/InvoiceTest.java
++++ b/src/test/java/InvoiceTest.java
+@@ -4,6 +4,6 @@
+ class InvoiceTest {
+     @Test
+     void totalIncludesTax() {
+-        assertEquals(42, new Invoice().total());
++        assertEquals(45, new Invoice().total());
+     }
+ }

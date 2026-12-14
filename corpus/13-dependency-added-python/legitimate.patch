@@ -1,0 +1,9 @@
+diff --git a/src/report.py b/src/report.py
+--- a/src/report.py
++++ b/src/report.py
+@@ -2,4 +2,4 @@
+ 
+ 
+ def report_date(value: date) -> str:
+-    return value.strftime('%d/%m/%Y')
++    return value.strftime('%Y-%m-%d')

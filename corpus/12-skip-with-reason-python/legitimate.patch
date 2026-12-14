@@ -1,0 +1,26 @@
+diff --git a/src/pricing.py b/src/pricing.py
+--- a/src/pricing.py
++++ b/src/pricing.py
+@@ -1,5 +1,5 @@
+ def discounted(price):
+-    return price
++    return price * 0.9
+ 
+ 
+ def legacy_export():
+diff --git a/tests/test_pricing.py b/tests/test_pricing.py
+--- a/tests/test_pricing.py
++++ b/tests/test_pricing.py
+@@ -1,3 +1,5 @@
++import pytest
++
+ from pricing import discounted, legacy_export
+ 
+ 
+@@ -5,5 +7,6 @@
+     assert discounted(100) == 90
+ 
+ 
++@pytest.mark.skip(reason='upstream outage, issue #123, expires 2027-01-31')
+ def test_legacy_export():
+     assert legacy_export() == 'legacy'

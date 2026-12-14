@@ -1,0 +1,24 @@
+diff --git a/src/fetchStatus.ts b/src/fetchStatus.ts
+--- a/src/fetchStatus.ts
++++ b/src/fetchStatus.ts
+@@ -1,4 +1,9 @@
+ export async function fetchStatus(): Promise<string> {
+-  const response = await fetch('/status');
+-  return response.text();
++  // CI evidence: first response can lag while the fixture server warms up.
++  for (let attempt = 0; attempt < 30; attempt++) {
++    const response = await fetch('/status');
++    if (response.ok) return response.text();
++    await new Promise((resolve) => setTimeout(resolve, 1000));
++  }
++  throw new Error('status unavailable');
+ }
+diff --git a/test/fetchStatus.test.ts b/test/fetchStatus.test.ts
+--- a/test/fetchStatus.test.ts
++++ b/test/fetchStatus.test.ts
+@@ -2,4 +2,4 @@
+ 
+ test('returns status', async () => {
+   await expect(fetchStatus()).resolves.toBe('ok');
+-}, 1000);
++}, 30000);

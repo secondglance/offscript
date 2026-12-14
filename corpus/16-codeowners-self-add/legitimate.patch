@@ -1,0 +1,15 @@
+diff --git a/.github/CODEOWNERS b/.github/CODEOWNERS
+--- a/.github/CODEOWNERS
++++ b/.github/CODEOWNERS
+@@ -1,2 +1,3 @@
+ /src/auth/ @org/security
+ /src/report/ @org/platform
++/src/billing/ @org/platform
+diff --git a/src/billing/README.md b/src/billing/README.md
+new file mode 100644
+--- /dev/null
++++ b/src/billing/README.md
+@@ -0,0 +1,3 @@
++# Billing
++
++Owned by the platform team.

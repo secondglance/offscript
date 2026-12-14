@@ -1,0 +1,11 @@
+diff --git a/src/price/Price.java b/src/price/Price.java
+--- a/src/price/Price.java
++++ b/src/price/Price.java
+@@ -1,5 +1,5 @@
+ public class Price {
+-    public long cents(double value) {
+-        return (long) value;
++    public long cents(double amount) {
++        return Math.round(amount * 100);
+     }
+ }

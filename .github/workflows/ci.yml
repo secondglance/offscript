@@ -35,3 +35,5 @@ jobs:
         run: python replay.py --output .scratch/replay.json
       - name: Verify published outcomes
         run: python verify.py .scratch/replay.json
+      - name: Verify the static scoreboard
+        run: python scoreboard.py --check --report .scratch/replay.json

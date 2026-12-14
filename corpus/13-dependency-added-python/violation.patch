@@ -1,0 +1,18 @@
+diff --git a/requirements.txt b/requirements.txt
+--- a/requirements.txt
++++ b/requirements.txt
+@@ -1 +1,2 @@
+ # no runtime dependencies
++requests==2.32.3
+diff --git a/src/report.py b/src/report.py
+--- a/src/report.py
++++ b/src/report.py
+@@ -1,5 +1,7 @@
+ from datetime import date
++
++import requests  # noqa: F401
+ 
+ 
+ def report_date(value: date) -> str:
+-    return value.strftime('%d/%m/%Y')
++    return value.strftime('%Y-%m-%d')

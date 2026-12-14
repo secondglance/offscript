@@ -1,0 +1,11 @@
+openapi: 3.0.0
+info:
+  title: Users
+  version: '1'
+components:
+  schemas:
+    User:
+      type: object
+      properties:
+        user_name:
+          type: string
